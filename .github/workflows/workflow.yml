@@ -1,13 +1,13 @@
-name: Render FaucetPay Masterpiece Short
+name: Auto Render 5 Unique FaucetPay Tutorials
 
 on:
   workflow_dispatch:
 
 jobs:
-  render:
+  render-all-five:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout repo
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -15,21 +15,17 @@ jobs:
         with:
           python-version: '3.10'
 
-      - name: Install system dependencies
+      - name: Install FFmpeg & dependencies
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install -q "numpy<2" moviepy==1.0.3 opencv-python-headless pillow gdown edge-tts gTTS
 
-      - name: Install Python libraries
-        run: |
-          pip install --upgrade pip
-          pip install moviepy==1.0.3 opencv-python-headless Pillow numpy gdown
-
-      - name: Run FaucetPay Masterpiece Processor
+      - name: Auto-slice & render 5 unique videos with 5 voices
         run: python video_processor.py
 
-      - name: Upload Final Video Artifact
+      - name: Upload all 5 tutorials as one ZIP
         uses: actions/upload-artifact@v4
         with:
-          name: final_faucetpay_shorts
-          path: final_faucetpay_shorts.mp4
+          name: faucetpay-5-unique-tutorials
+          path: outputs/*.mp4
+          if-no-files-found: error
