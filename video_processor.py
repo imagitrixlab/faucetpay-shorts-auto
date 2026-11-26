@@ -214,7 +214,7 @@ VIDEO_CONFIGS = [
 
 
 def get_screen_recording():
-    """Downloads the 164MB screen recording cleanly from Google Drive using gdown --fuzzy."""
+    """Downloads the 164MB screen recording cleanly from Google Drive."""
     link = GDRIVE_SCREEN_LINK.strip()
     if not link.startswith("http"):
         raise RuntimeError("❌ Invalid GDRIVE_SCREEN_LINK!")
@@ -224,13 +224,21 @@ def get_screen_recording():
     if os.path.exists(out_file):
         os.remove(out_file)
 
-    subprocess.run([sys.executable, "-m", "gdown", "--fuzzy", link, "-O", out_file], check=False)
+    match = re.search(r"/d/([a-zA-Z0-9_-]+)", link) or re.search(r"id=([a-zA-Z0-9_-]+)", link)
+    file_id = match.group(1) if match else None
+
+    try:
+        import gdown
+        if file_id:
+            gdown.download(id=file_id, output=out_file, quiet=False)
+        else:
+            gdown.download(url=link, output=out_file, quiet=False, fuzzy=True)
+    except Exception as exc:
+        print(f"⚠️ Python gdown API fallback: {exc}")
 
     if not (os.path.exists(out_file) and os.path.getsize(out_file) > 5_000_000):
-        match = re.search(r"/d/([a-zA-Z0-9_-]+)", link) or re.search(r"id=([a-zA-Z0-9_-]+)", link)
-        if match:
-            file_id = match.group(1)
-            subprocess.run([sys.executable, "-m", "gdown", "--id", file_id, "-O", out_file], check=True)
+        target = file_id if file_id else link
+        subprocess.run([sys.executable, "-m", "gdown", target, "-O", out_file], check=True)
 
     if os.path.exists(out_file) and os.path.getsize(out_file) > 5_000_000:
         size_mb = os.path.getsize(out_file) / (1024 * 1024)
@@ -477,7 +485,6 @@ def prepare_crystal_phone_clip(screen_path, seg_idx, start_t, end_t, blur_deposi
     sub_dur = max(0.5, sub.duration)
 
     def composite_on_stage(get_frame, t):
-        # স্মুথ লাস্ট-ফ্রেম হোল্ড (কোনো লুপ জাম্প থাকবে না)
         safe_t = min(t, max(0.0, sub_dur - 0.05))
         screen = get_frame(safe_t)
         if screen.shape[0] != PHONE_H or screen.shape[1] != PHONE_W:
