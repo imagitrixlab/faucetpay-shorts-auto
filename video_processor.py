@@ -27,193 +27,193 @@ W, H = 1080, 1920
 OUTPUT_DIR = "outputs"
 PHONE_W, PHONE_H = 660, 1240
 PHONE_X = (W - PHONE_W) // 2
-PHONE_Y = 220
+PHONE_Y = 224
 
-# ব্যাচ ২: ৫টি সম্পূর্ণ নতুন অ্যাঙ্গেল, ন্যাচারাল ফার্স্ট-পার্সন স্ক্রিপ্ট, নতুন ভয়েস, নতুন কালার থিম ও ডায়নামিক জুম
+# ব্যাচ ৩ (ভিডিও ১১–১৫): ক্রস-সেকশন রিমিক্স, ৫টি নতুন ভয়েস, স্লো ডায়নামিক মোশন, নতুন থিম ও ১০০% প্রাইভেসি সেফটি
 VIDEO_CONFIGS = [
     {
-        "id": 6,
-        "slug": "06_faucet_health_red_flags",
-        "zoom": 1.07,
-        "segments": [
-            (23.0, 29.0, False),
-            (32.0, 41.0, False),
-            (41.0, 50.0, False),
-            (50.0, 57.5, False),
-        ],
-        "voice": "en-GB-RyanNeural",
-        "broll": "fp-broll-ui-claim",
-        "theme": {"bg_top": (28, 10, 18), "bg_bot": (54, 18, 34), "glow": (52, 16, 28), "accent": (255, 95, 130), "gold": (255, 220, 80)},
-        "intro_l1": "FAUCETPAY HEALTH SCORE GUIDE",
-        "intro_l2": "SPOT ACTIVE VS EMPTY FAUCETS FAST",
-        "outro_l1": "CHECK LIVE FAUCET HEALTH NOW",
-        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
-        "script": (
-            "Honestly, I used to waste so much time clicking random crypto faucets that turned out to be completely empty. "
-            "Now I just check one quick thing inside FaucetPay, which is my go-to micro-wallet for small payouts. "
-            "First, open the Faucet Directory and look straight at the colored Health bar on each card. "
-            "Second, skip anything sitting near zero percent, because that usually means the site is dry right now. "
-            "Third, I stick to green eighty-five to one hundred percent health cards that also show solid seven-day payouts and active users. "
-            "If you want to check the live list yourself, my official link is in the description."
-        ),
-        "headers": [
-            ("STEP 1 OF 3 • CHECK HEALTH BAR", "LIVE BALANCE INDICATOR ON EVERY CARD"),
-            ("STEP 2 OF 3 • AVOID 0% RED FLAGS", "SKIP DRY OR INACTIVE FAUCET SITES"),
-            ("STEP 3 OF 3 • PICK 85%–100% GREEN", "VERIFY 7-DAY PAID & ACTIVE USERS"),
-        ],
-        "captions": [
-            ("STEP 1: READ THE HEALTH % FIRST", "BUILT-IN FAUCETPAY SAFETY METRIC"),
-            ("STEP 2: SKIP LOW HEALTH LISTINGS", "AVOID WASTING TIME ON EMPTY SITES"),
-            ("CHECK 7-DAY PAYOUT VOLUME", "CONFIRMS REAL RECENT REWARDS"),
-            ("STEP 3: PICK 100% GREEN HEALTH!", "DIRECT MICRO-PAYOUTS TO WALLET"),
-        ],
-    },
-    {
-        "id": 7,
-        "slug": "07_ptc_timer_vs_payout_math",
+        "id": 11,
+        "slug": "11_faucetpay_beginner_daily_roadmap",
         "zoom": 1.08,
         "segments": [
-            (66.5, 72.0, False),
-            (72.0, 79.0, False),
-            (79.0, 88.0, False),
-            (88.0, 96.5, False),
+            (1.0, 8.5, False),
+            (10.0, 18.5, False),
+            (22.5, 31.0, False),
+            (128.5, 137.0, False),
         ],
-        "voice": "en-US-JennyNeural",
+        "voice": "en-CA-LiamNeural",
         "broll": "fp-broll-ui-balance",
-        "theme": {"bg_top": (10, 14, 38), "bg_bot": (18, 30, 72), "glow": (18, 36, 62), "accent": (90, 245, 200), "gold": (255, 215, 75)},
-        "intro_l1": "FAUCETPAY PTC SMART CHECKLIST",
-        "intro_l2": "COMPARE TIMERS & STAY SAFE IN 3 STEPS",
-        "outro_l1": "TRY FAUCETPAY PAID-TO-CLICK",
+        "theme": {"bg_top": (12, 24, 18), "bg_bot": (22, 50, 38), "glow": (18, 48, 36), "accent": (70, 245, 190), "gold": (255, 220, 75)},
+        "intro_l1": "FAUCETPAY BEGINNER ROADMAP",
+        "intro_l2": "MY SIMPLE 3-STEP DAILY ROUTINE",
+        "outro_l1": "START YOUR FAUCETPAY ROUTINE",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "Whenever I open the Paid-to-Click tab on FaucetPay, I follow a super simple routine so I do not waste time or fall for bad links. "
-            "FaucetPay is a crypto micro-wallet where these tiny USDT rewards land directly in your balance. "
-            "First, always respect that yellow Caution banner at the top—never send money to any advertised website. "
-            "Second, I compare the timer against the payout and clear the fast ten to fifteen second ads before touching thirty-second ones. "
-            "Third, just hit Watch, let the countdown finish, do the quick check, and it credits right away. "
-            "My official link is down in the description."
+            "If you just opened a FaucetPay account and feel overwhelmed by all the tabs, here is the simple three-step routine I actually follow. "
+            "FaucetPay is a crypto micro-wallet that bundles twenty-plus coins and hundreds of verified partner sites in one place. "
+            "First, start on the Earn Hub so you can see the main options—Faucets, Paid-to-Click, and Crypto Staking—without getting lost. "
+            "Second, jump into the Faucet Directory and filter by your favorite coin instead of clicking random links. "
+            "Third, finish on the Wallet screen to verify your micro-rewards landed cleanly in your balance. "
+            "If you want to try this setup, my official link is in the description."
         ),
         "headers": [
-            ("STEP 1 OF 3 • READ CAUTION RULE", "NEVER SEND FUNDS TO AD LINKS"),
-            ("STEP 2 OF 3 • COMPARE AD TIMERS", "10s–15s ADS VS 30s CAMPAIGNS"),
-            ("STEP 3 OF 3 • WATCH & VERIFY", "UPFRONT USDT CREDITED INSTANTLY"),
+            ("STEP 1 OF 3 • START ON EARN HUB", "OVERVIEW OF CORE MICRO-EARN TOOLS"),
+            ("STEP 2 OF 3 • FILTER THE DIRECTORY", "PICK ONE COIN & VERIFIED PARTNERS"),
+            ("STEP 3 OF 3 • CHECK YOUR WALLET", "CONFIRM INSTANT BALANCE CREDITS"),
         ],
         "captions": [
-            ("STEP 1: SAFETY FIRST ON PTC", "FOLLOW THE BUILT-IN CAUTION BOX"),
-            ("STEP 2: CHECK TIMER VS REWARD", "PICK FAST 10s–15s LISTINGS FIRST"),
-            ("TRANSPARENT USDT PAYOUTS", "EXACT AMOUNT SHOWN BEFORE CLICK"),
-            ("STEP 3: COMPLETE QUICK CHECK!", "CREDITS STRAIGHT TO YOUR WALLET"),
+            ("STEP 1: KEEP YOUR ROUTINE SIMPLE", "ONE MICRO-WALLET FOR 20+ COINS"),
+            ("EXPLORE EARN TAB OPTIONS FIRST", "FAUCETS, PTC ADS & STAKING HUB"),
+            ("STEP 2: FILTER BY YOUR COIN", "SKIP RANDOM UNVERIFIED LINKS"),
+            ("STEP 3: TRACK LIVE CREDITS!", "ALL BALANCES IN ONE DASHBOARD"),
         ],
     },
     {
-        "id": 8,
-        "slug": "08_ltc_deposit_minimum_rules",
-        "zoom": 1.06,
-        "segments": [
-            (126.5, 130.5, False),
-            (114.6, 118.0, True),
-            (118.0, 121.3, True),
-            (121.3, 124.5, True),
-        ],
-        "voice": "en-AU-WilliamNeural",
-        "broll": "fp-broll-ui-swap",
-        "theme": {"bg_top": (14, 22, 12), "bg_bot": (26, 46, 20), "glow": (22, 48, 18), "accent": (165, 255, 85), "gold": (255, 225, 70)},
-        "intro_l1": "FAUCETPAY DEPOSIT RULES 101",
-        "intro_l2": "MINIMUMS, CONFIRMATIONS & CHAIN SAFETY",
-        "outro_l1": "CHECK YOUR FAUCETPAY WALLET",
-        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
-        "script": (
-            "One mistake I see beginners make all the time is sending small crypto transfers without checking the minimum deposit or the right chain. "
-            "Here is how I double-check it on my own FaucetPay micro-wallet. "
-            "First, open your Wallet tab and tap Deposit on the exact coin you need, like Litecoin here. "
-            "Second, read that yellow warning box carefully—for Litecoin, only use the native LTC network so you do not lose funds. "
-            "Third, check the specs at the bottom: it only needs zero point zero zero zero zero zero one LTC minimum, one confirmation, and zero platform deposit fee. "
-            "Grab my official link in the description to try it."
-        ),
-        "headers": [
-            ("STEP 1 OF 3 • SELECT COIN DEPOSIT", "OPEN WALLET → TAP DEPOSIT"),
-            ("STEP 2 OF 3 • VERIFY EXACT CHAIN", "NATIVE LTC NETWORK ONLY"),
-            ("STEP 3 OF 3 • CHECK BOTTOM SPECS", "0.000001 LTC MIN • 1 CONFIRMATION"),
-        ],
-        "captions": [
-            ("STEP 1: CHECK RULES BEFORE SENDING", "AVOID LOST MICRO-TRANSFERS"),
-            ("STEP 2: MATCH THE EXACT NETWORK", "NEVER MIX WRONG BLOCKCHAINS"),
-            ("ONLY 1 BLOCKCHAIN CONFIRMATION", "FAST CREDITING TO YOUR WALLET"),
-            ("STEP 3: TINY MIN & 0 DEPOSIT FEE!", "CLEAR SPECS SHOWN UPFRONT"),
-        ],
-    },
-    {
-        "id": 9,
-        "slug": "09_multi_coin_wallet_activity_audit",
+        "id": 12,
+        "slug": "12_crypto_staking_options_walkthrough",
         "zoom": 1.09,
         "segments": [
-            (126.0, 131.0, False),
-            (131.0, 136.5, False),
-            (136.5, 141.5, False),
-            (141.5, 145.5, False),
+            (9.5, 15.6, False),
+            (103.5, 109.8, False),
+            (15.6, 19.4, False),
+            (129.0, 136.0, False),
         ],
-        "voice": "en-GB-SoniaNeural",
-        "broll": "fp-broll-ui-balance",
-        "theme": {"bg_top": (8, 20, 32), "bg_bot": (16, 40, 60), "glow": (14, 38, 56), "accent": (255, 130, 95), "gold": (255, 225, 85)},
-        "intro_l1": "AUDIT YOUR FAUCETPAY WALLET",
-        "intro_l2": "TRACK 23 COINS & REAL PAYOUTS LIVE",
-        "outro_l1": "MANAGE 23 COINS IN ONE PLACE",
+        "voice": "en-AU-NatashaNeural",
+        "broll": "fp-broll-ui-swap",
+        "theme": {"bg_top": (24, 12, 34), "bg_bot": (48, 22, 66), "glow": (42, 18, 60), "accent": (235, 115, 255), "gold": (255, 225, 85)},
+        "intro_l1": "FAUCETPAY STAKING WALKTHROUGH",
+        "intro_l2": "POOLED, NATIVE & LIQUIDITY TABS",
+        "outro_l1": "EXPLORE FAUCETPAY STAKING HUB",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "Trying to track tiny rewards across different wallets gets super messy, which is why I keep everything inside FaucetPay. "
-            "It is a single crypto micro-wallet that holds twenty-three coins in one dashboard. "
-            "First, on the Wallet screen, you have Deposit, Withdraw, Swap, and Send right at the top. "
-            "Second, I scroll down through my individual coin rows like Litecoin, Polygon, Bitcoin, and BNB to see what is actually building up. "
-            "Third, I check the Recent Activity feed below to verify my completed withdrawals and incoming USDT payouts with exact timestamps. "
-            "You can set yours up using my official link in the description."
+            "Most people only know FaucetPay for small faucet claims, so they completely miss the Flagship Crypto Staking section inside the Earn tab. "
+            "Here is how I navigate it inside my FaucetPay micro-wallet. "
+            "First, tap Earn and open Crypto Staking right at the top to view the live staking overview and current rates. "
+            "Second, compare the three product categories shown—Pooled, Native, and Liquidity—so you understand how each option works before locking any coins. "
+            "Third, head back to your Wallet tab to check which supported coins you already hold before deciding anything. "
+            "Always read the terms carefully, and check my official link in the description to explore it."
         ),
         "headers": [
-            ("STEP 1 OF 3 • ALL-IN-ONE WALLET", "23 COINS + 4 QUICK ACTION BUTTONS"),
-            ("STEP 2 OF 3 • CHECK COIN BALANCES", "LTC, POL, BTC, BNB & MORE LIVE"),
-            ("STEP 3 OF 3 • AUDIT RECENT FEED", "VERIFY WITHDRAWALS & CREDITS"),
+            ("STEP 1 OF 3 • OPEN STAKING TAB", "TAP EARN → CRYPTO STAKING"),
+            ("STEP 2 OF 3 • COMPARE 3 OPTIONS", "POOLED • NATIVE • LIQUIDITY"),
+            ("STEP 3 OF 3 • CHECK WALLET COINS", "VERIFY HOLDINGS BEFORE STAKING"),
         ],
         "captions": [
-            ("STEP 1: 23 COINS IN ONE DASHBOARD", "NO MESSY MULTIPLE WALLETS"),
-            ("STEP 2: MONITOR EACH COIN ROW", "LIVE BALANCES UPDATED INSTANTLY"),
-            ("CHECK EVERY INCOMING REWARD", "TRANSPARENT PAYOUT HISTORY"),
-            ("STEP 3: AUDIT COMPLETED PAYOUTS!", "FULL TIMESTAMPS & AMOUNTS LOGGED"),
+            ("STEP 1: BUILT-IN STAKING SECTION", "RIGHT INSIDE THE EARN MENU"),
+            ("CHECK LIVE OVERVIEW & RATES", "TRANSPARENT TERMS SHOWN UPFRONT"),
+            ("STEP 2: THREE STAKING CATEGORIES", "POOLED, NATIVE & LIQUIDITY POOLS"),
+            ("STEP 3: REVIEW YOUR WALLET!", "CHECK SUPPORTED COINS FIRST"),
         ],
     },
     {
-        "id": 10,
-        "slug": "10_internal_liquidity_swap_records",
-        "zoom": 1.07,
+        "id": 13,
+        "slug": "13_faucet_7day_payout_volume_filter",
+        "zoom": 1.10,
         "segments": [
-            (148.0, 154.0, False),
-            (154.0, 160.0, False),
-            (160.0, 165.5, False),
-            (165.5, 170.8, False),
+            (25.5, 34.0, False),
+            (35.0, 43.5, False),
+            (43.5, 51.5, False),
+            (51.5, 57.8, False),
         ],
-        "voice": "en-US-EricNeural",
-        "broll": "fp-broll-ui-swap",
-        "theme": {"bg_top": (12, 14, 22), "bg_bot": (26, 30, 46), "glow": (28, 34, 52), "accent": (180, 215, 255), "gold": (255, 215, 65)},
-        "intro_l1": "FAUCETPAY COIN SWAP LEDGER",
-        "intro_l2": "HOW INTERNAL LIQUIDITY SWAPS WORK",
-        "outro_l1": "TRY FAUCETPAY INSTANT SWAP",
+        "voice": "en-US-GuyNeural",
+        "broll": "fp-broll-ui-claim",
+        "theme": {"bg_top": (10, 18, 34), "bg_bot": (18, 38, 70), "glow": (14, 42, 66), "accent": (65, 205, 255), "gold": (255, 210, 65)},
+        "intro_l1": "7-DAY PAYOUT VOLUME CHECK",
+        "intro_l2": "SPOT REAL PAYING FAUCETS FAST",
+        "outro_l1": "FILTER ACTIVE FAUCETS NOW",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "Sending a tiny crypto balance to a big exchange just to swap it usually eats up half your money in gas fees. "
-            "That is why I just use the built-in Coin Swap inside FaucetPay's micro-wallet. "
-            "First, open the Swap tab to convert between coins like USDT and Litecoin directly against internal liquidity. "
-            "Second, always check the live rate and fee upfront before confirming—there are no confusing order books to deal with. "
-            "Third, scroll down to the Swap History log where every single past conversion is recorded cleanly with exact amounts. "
-            "Check it out using my official link in the description."
+            "A flashy faucet claim button means nothing if the site is not actually paying users this week. "
+            "That is why I always check two real numbers inside the FaucetPay micro-wallet directory before opening any site. "
+            "First, filter the Faucet Directory by your target coin, like Litecoin here, so every listing matches your wallet. "
+            "Second, look closely at the seven-day total paid and users paid counts—those numbers prove real payouts are flowing right now. "
+            "Third, pair strong seven-day volume with an eighty-seven to one hundred percent green health score before clicking Claim. "
+            "You can test this filter using my official link in the description."
         ),
         "headers": [
-            ("STEP 1 OF 3 • BUILT-IN COIN SWAP", "CONVERT COINS INSIDE MICRO-WALLET"),
-            ("STEP 2 OF 3 • INTERNAL LIQUIDITY", "NO EXTERNAL EXCHANGE GAS FEES"),
-            ("STEP 3 OF 3 • SWAP HISTORY LOG", "AUDIT EVERY PAST USDT → LTC SWAP"),
+            ("STEP 1 OF 3 • PICK TARGET COIN", "FILTER PUBLIC DIRECTORY BY LTC"),
+            ("STEP 2 OF 3 • CHECK 7-DAY VOLUME", "VERIFY REAL PAYOUTS & USERS PAID"),
+            ("STEP 3 OF 3 • MATCH GREEN HEALTH", "COMBINE HIGH VOLUME + 87–100%"),
         ],
         "captions": [
-            ("STEP 1: OPEN THE SWAP TAB", "BUILT RIGHT INTO FAUCETPAY"),
-            ("STEP 2: SETTLED INSTANTLY", "USES INTERNAL WALLET LIQUIDITY"),
-            ("CHECK LIVE RATE & CLEAR FEE", "NO COMPLEX ORDER BOOKS NEEDED"),
-            ("STEP 3: FULL CONVERSION LEDGER!", "EVERY SWAP LOGGED WITH AMOUNTS"),
+            ("STEP 1: FILTER BY PAYING COIN", "MATCHES YOUR MICRO-WALLET"),
+            ("STEP 2: CHECK 7-DAY TOTAL PAID", "PROVES ACTIVE WEEKLY PAYOUTS"),
+            ("LOOK AT ACTIVE USERS PAID", "REAL COMMUNITY VERIFICATION"),
+            ("STEP 3: PICK HIGH HEALTH & CLAIM!", "SKIP EMPTY LOW-VOLUME SITES"),
+        ],
+    },
+    {
+        "id": 14,
+        "slug": "14_one_confirmation_micro_deposit_guide",
+        "zoom": 1.07,
+        "segments": [
+            (128.5, 132.5, False),
+            (114.8, 118.2, True),
+            (118.2, 121.4, True),
+            (121.4, 124.5, True),
+        ],
+        "voice": "en-CA-ClaraNeural",
+        "broll": "fp-broll-ui-swap",
+        "theme": {"bg_top": (28, 14, 10), "bg_bot": (54, 28, 18), "glow": (52, 26, 14), "accent": (255, 155, 75), "gold": (125, 245, 200)},
+        "intro_l1": "1-CONFIRMATION DEPOSIT CHECK",
+        "intro_l2": "HOW MICRO-DEPOSITS SETTLE SAFELY",
+        "outro_l1": "CHECK DEPOSIT SPECS ON FAUCETPAY",
+        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
+        "script": (
+            "Normal crypto exchanges often block tiny transfers with high minimums, which is why I check deposit specs inside FaucetPay before moving small balances. "
+            "FaucetPay is a micro-wallet designed specifically to handle micro-amounts cleanly. "
+            "First, go to your Wallet tab and tap Deposit next to your chosen coin, like Litecoin. "
+            "Second, always read the yellow warning box—send strictly on the native LTC blockchain so your transfer never gets lost. "
+            "Third, verify the bottom rules: Litecoin accepts a tiny zero point zero zero zero zero zero one LTC minimum with just one confirmation and zero platform deposit fee. "
+            "Check my official link in the description to get started."
+        ),
+        "headers": [
+            ("STEP 1 OF 3 • OPEN COIN DEPOSIT", "WALLET TAB → TAP DEPOSIT"),
+            ("STEP 2 OF 3 • MATCH EXACT CHAIN", "NATIVE LTC BLOCKCHAIN ONLY"),
+            ("STEP 3 OF 3 • CHECK MICRO LIMITS", "0.000001 LTC • 1 CONFIRMATION"),
+        ],
+        "captions": [
+            ("STEP 1: BUILT FOR MICRO-BALANCES", "LOW MINIMUMS VS BIG EXCHANGES"),
+            ("STEP 2: READ THE YELLOW WARNING", "NEVER SEND ON WRONG NETWORKS"),
+            ("FAST 1-CONFIRMATION SETTLEMENT", "NO LONG WAITING TIMES"),
+            ("STEP 3: 0 PLATFORM DEPOSIT FEE!", "VERIFY ALL SPECS UPFRONT"),
+        ],
+    },
+    {
+        "id": 15,
+        "slug": "15_combine_small_rewards_via_coin_swap",
+        "zoom": 1.08,
+        "segments": [
+            (68.0, 76.5, False),
+            (132.5, 141.5, False),
+            (150.0, 160.5, False),
+            (160.5, 170.5, False),
+        ],
+        "voice": "en-GB-ThomasNeural",
+        "broll": "fp-broll-ui-balance",
+        "theme": {"bg_top": (8, 22, 26), "bg_bot": (16, 46, 52), "glow": (12, 46, 50), "accent": (85, 240, 235), "gold": (255, 220, 70)},
+        "intro_l1": "CONSOLIDATE TINY BALANCES",
+        "intro_l2": "EARN USDT → SWAP TO ONE COIN",
+        "outro_l1": "TRY FAUCETPAY COIN SWAP",
+        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
+        "script": (
+            "When you collect tiny rewards across Paid-to-Click ads and multiple faucets, your balance ends up scattered across several coins. "
+            "Here is how I consolidate everything into one coin inside FaucetPay's micro-wallet without paying external exchange gas fees. "
+            "First, collect small USDT or faucet credits that settle directly into your Wallet dashboard. "
+            "Second, open the built-in Swap tab to convert coins like USDT straight into Litecoin against internal liquidity, checking the live rate upfront. "
+            "Third, scroll down to Recent Swaps where every completed conversion is logged transparently with exact amounts. "
+            "Try it yourself using my official link in the description."
+        ),
+        "headers": [
+            ("STEP 1 OF 3 • COLLECT MICRO-REWARDS", "USDT & FAUCETS LAND IN ONE WALLET"),
+            ("STEP 2 OF 3 • USE BUILT-IN SWAP", "CONVERT USDT → LTC INTERNALLY"),
+            ("STEP 3 OF 3 • AUDIT SWAP LEDGER", "EVERY CONVERSION LOGGED LIVE"),
+        ],
+        "captions": [
+            ("STEP 1: STOP SCATTERED BALANCES", "ALL MICRO-REWARDS IN ONE PLACE"),
+            ("CHECK LIVE COIN ROWS FIRST", "SPOT SMALL BALANCES TO COMBINE"),
+            ("STEP 2: INSTANT INTERNAL SWAP", "NO EXTERNAL EXCHANGE GAS FEES"),
+            ("STEP 3: TRANSPARENT SWAP LOG!", "TRACK EVERY USDT → LTC RECORD"),
         ],
     },
 ]
@@ -295,7 +295,7 @@ def build_studio_base_and_mask(theme):
     bg[:, :, 1] = t_g + (y_grid / H) * (b_g - t_g)
     bg[:, :, 2] = t_b + (y_grid / H) * (b_b - t_b)
 
-    dist_center = np.sqrt(((x_grid - W * 0.5) / 540.0) ** 2 + ((y_grid - H * 0.45) / 620.0) ** 2)
+    dist_center = np.sqrt(((x_grid - W * 0.5) / 520.0) ** 2 + ((y_grid - H * 0.44) / 600.0) ** 2)
     glow = np.exp(-dist_center ** 2)
     bg[:, :, 0] += glow * g_r
     bg[:, :, 1] += glow * g_g
@@ -305,19 +305,19 @@ def build_studio_base_and_mask(theme):
     bezel = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     draw = ImageDraw.Draw(bezel)
     draw.rounded_rectangle(
-        [PHONE_X - 16, PHONE_Y - 14, PHONE_X + PHONE_W + 16, PHONE_Y + PHONE_H + 18],
-        radius=46, fill=(2, 10, 14, 212)
+        [PHONE_X - 18, PHONE_Y - 16, PHONE_X + PHONE_W + 18, PHONE_Y + PHONE_H + 20],
+        radius=48, fill=(2, 10, 14, 218)
     )
     draw.rounded_rectangle(
-        [PHONE_X - 7, PHONE_Y - 7, PHONE_X + PHONE_W + 7, PHONE_Y + PHONE_H + 7],
-        radius=38, outline=(ac_r, ac_g, ac_b, 240), width=4
+        [PHONE_X - 8, PHONE_Y - 8, PHONE_X + PHONE_W + 8, PHONE_Y + PHONE_H + 8],
+        radius=40, outline=(ac_r, ac_g, ac_b, 245), width=5
     )
     bezel_np = np.array(bezel)
     bezel_rgb = bezel_np[:, :, :3].astype(np.float32)
     bezel_alpha = (bezel_np[:, :, 3:4].astype(np.float32)) / 255.0
 
     mask_img = Image.new("L", (PHONE_W, PHONE_H), 0)
-    ImageDraw.Draw(mask_img).rounded_rectangle([0, 0, PHONE_W - 1, PHONE_H - 1], radius=32, fill=255)
+    ImageDraw.Draw(mask_img).rounded_rectangle([0, 0, PHONE_W - 1, PHONE_H - 1], radius=34, fill=255)
     screen_alpha = (np.array(mask_img).astype(np.float32) / 255.0)[:, :, None]
     return base_rgb, bezel_rgb, bezel_alpha, screen_alpha
 
@@ -364,7 +364,6 @@ def generate_auto_voice(script_text, voice_name, work_dir):
                     print(f"⚠️ edge-tts chunk {idx} attempt {attempt + 1} failed: {exc}")
                     time.sleep(1.5)
 
-            # প্রতিটি বাক্যের পর স্বাভাবিক দম নেওয়ার বিরতি (150ms - 260ms)
             pad_ms = rng.randint(150, 260)
             subprocess.run([
                 "ffmpeg", "-y", "-loglevel", "error", "-i", c_mp3,
@@ -492,7 +491,7 @@ def prepare_broll_backdrop_reader(broll_path, total_dur, work_dir, to_close):
         "ffmpeg", "-y", "-loglevel", "error",
         "-stream_loop", "-1", "-i", broll_path,
         "-t", f"{total_dur:.2f}",
-        "-vf", f"fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=24:4,eq=brightness=-0.28:saturation=0.60",
+        "-vf", f"fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=24:4,eq=brightness=-0.26:saturation=0.65",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p", "-an",
         broll_bg_path
     ], check=True)
@@ -523,7 +522,7 @@ def prepare_crystal_phone_clip(screen_path, seg_idx, start_t, end_t, blur_deposi
         f"setpts={pts_factor:.6f}*PTS,fps=30,"
         f"crop={cw}:{ch}:{zx}:{zy},"
         f"scale={PHONE_W}:{PHONE_H}:flags=lanczos,"
-        f"unsharp=3:3:0.55:3:3:0.0,eq=contrast=1.04:brightness=0.01"
+        f"unsharp=3:3:0.58:3:3:0.0,eq=contrast=1.05:brightness=0.015:saturation=1.04"
     )
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error",
@@ -544,6 +543,7 @@ def prepare_crystal_phone_clip(screen_path, seg_idx, start_t, end_t, blur_deposi
             screen = cv2.resize(screen, (PHONE_W, PHONE_H), interpolation=cv2.INTER_LANCZOS4)
 
         if blur_deposit:
+            # ডিপোজিট স্ক্রিনে জুম ফিক্সড রেখে QR ও LTC অ্যাড্রেসে ১০০% ফ্রস্টেড ব্লার
             screen = screen.copy()
             by1, by2 = int(PHONE_H * 0.30), int(PHONE_H * 0.52)
             bx1, bx2 = int(PHONE_W * 0.06), int(PHONE_W * 0.94)
@@ -551,12 +551,21 @@ def prepare_crystal_phone_clip(screen_path, seg_idx, start_t, end_t, blur_deposi
             small = cv2.resize(patch, (16, 8), interpolation=cv2.INTER_AREA)
             frosted = cv2.resize(small, (bx2 - bx1, by2 - by1), interpolation=cv2.INTER_LINEAR)
             screen[by1:by2, bx1:bx2] = cv2.GaussianBlur(frosted, (45, 45), 0)
+        else:
+            # স্লো ডায়নামিক কেন-বার্নস জুম-ইন মোশন (আগের ব্যাচ থেকে সম্পূর্ণ ইউনিক ভিজ্যুয়াল সিগনেচার)
+            progress = np.clip(t / max(0.1, target_dur), 0.0, 1.0)
+            dyn_z = 1.0 + 0.035 * progress
+            nw = int(PHONE_W / dyn_z)
+            nh = int(PHONE_H / dyn_z)
+            ox = (PHONE_W - nw) // 2
+            oy = (PHONE_H - nh) // 2
+            screen = cv2.resize(screen[oy:oy + nh, ox:ox + nw], (PHONE_W, PHONE_H), interpolation=cv2.INTER_LINEAR)
 
         canvas_f = base_rgb.astype(np.float32)
         if broll_clip is not None:
             bt = min(stage_offset_t + t, max(0.0, broll_clip.duration - 0.05))
             bframe = broll_clip.get_frame(bt).astype(np.float32)
-            canvas_f = canvas_f * 0.84 + bframe * 0.16
+            canvas_f = canvas_f * 0.82 + bframe * 0.18
         canvas_f = bezel_rgb * bezel_alpha + canvas_f * (1.0 - bezel_alpha)
         canvas = np.clip(canvas_f, 0, 255).astype(np.uint8)
         roi = canvas[PHONE_Y:PHONE_Y + PHONE_H, PHONE_X:PHONE_X + PHONE_W].astype(np.float32)
@@ -576,28 +585,29 @@ def build_animated_stream_card(stream_webm_path, logo_path, prefix, duration, l1
     elif logo_path and os.path.exists(logo_path):
         card_layers.append(ImageClip(logo_path).resize(width=620).set_duration(duration).set_position(("center", 680)))
 
-    pill_w, pill_h = 900, 128
+    pill_w, pill_h = 910, 130
     p_img = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
     draw = ImageDraw.Draw(p_img)
     ac = theme["accent"]
     gd = theme["gold"]
-    draw.rounded_rectangle([4, 4, pill_w - 4, pill_h - 4], radius=30, fill=(4, 18, 24, 240), outline=(ac[0], ac[1], ac[2], 255), width=4)
+    draw.rounded_rectangle([4, 4, pill_w - 4, pill_h - 4], radius=34, fill=(4, 18, 24, 242), outline=(ac[0], ac[1], ac[2], 255), width=4)
     f1 = fit_font(draw, l1, pill_w - 70, 36)
     f2 = fit_font(draw, l2, pill_w - 70, 30)
     b1 = draw.textbbox((0, 0), l1, font=f1)
     b2 = draw.textbbox((0, 0), l2, font=f2)
     draw.text(((pill_w - (b1[2] - b1[0])) // 2, 20), l1, font=f1, fill=(255, 255, 255, 255))
-    draw.text(((pill_w - (b2[2] - b2[0])) // 2, 70), l2, font=f2, fill=(gd[0], gd[1], gd[2], 255))
-    card_layers.append(ImageClip(np.array(p_img)).set_duration(duration).set_position(((W - pill_w) // 2, 1460)))
+    draw.text(((pill_w - (b2[2] - b2[0])) // 2, 72), l2, font=f2, fill=(gd[0], gd[1], gd[2], 255))
+    card_layers.append(ImageClip(np.array(p_img)).set_duration(duration).set_position(((W - pill_w) // 2, 1455)))
     return CompositeVideoClip(card_layers, size=(W, H)).set_duration(duration).set_fps(30)
 
 
 def make_step_header(step_tag, bot_text, start_t, duration, theme):
-    bw, bh = 880, 114
+    bw, bh = 890, 114
     img = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
     draw = ImageDraw.Draw(img)
+    ac = theme["accent"]
     gd = theme["gold"]
-    draw.rounded_rectangle([4, 4, bw - 4, bh - 4], radius=28, fill=(5, 22, 30, 246), outline=(gd[0], gd[1], gd[2], 255), width=4)
+    draw.rounded_rectangle([4, 4, bw - 4, bh - 4], radius=32, fill=(5, 22, 30, 248), outline=(ac[0], ac[1], ac[2], 255), width=4)
     avail_w = bw - 90
     f_top = fit_font(draw, step_tag, avail_w, 27)
     f_bot = fit_font(draw, bot_text, avail_w, 33)
@@ -605,7 +615,7 @@ def make_step_header(step_tag, bot_text, start_t, duration, theme):
     b2 = draw.textbbox((0, 0), bot_text, font=f_bot)
     draw.text(((bw - (b1[2] - b1[0])) // 2, 17), step_tag, font=f_top, fill=(gd[0], gd[1], gd[2], 255))
     draw.text(((bw - (b2[2] - b2[0])) // 2, 55), bot_text, font=f_bot, fill=(255, 255, 255, 255))
-    return ImageClip(np.array(img)).set_start(start_t).set_duration(duration).set_position(((W - bw) // 2, 88))
+    return ImageClip(np.array(img)).set_start(start_t).set_duration(duration).set_position(((W - bw) // 2, 90))
 
 
 def make_punch_caption(line1, line2, start_t, duration, theme):
@@ -623,14 +633,14 @@ def make_punch_caption(line1, line2, start_t, duration, theme):
     box_w = min(canvas_w - 20, max(w1, w2) + 96)
     box_h = h1 + h2 + 52
     bx, by = (canvas_w - box_w) // 2, (canvas_h - box_h) // 2
-    draw.rounded_rectangle([bx, by, bx + box_w, by + box_h], radius=26, fill=(4, 16, 22, 246), outline=(ac[0], ac[1], ac[2], 255), width=4)
+    draw.rounded_rectangle([bx, by, bx + box_w, by + box_h], radius=30, fill=(4, 16, 22, 248), outline=(gd[0], gd[1], gd[2], 255), width=4)
     x1, y1 = (canvas_w - w1) // 2, by + 16
     draw.text((x1 + 2, y1 + 2), line1, font=font1, fill=(0, 0, 0, 255))
     draw.text((x1, y1), line1, font=font1, fill=(238, 250, 255, 255))
     x2, y2 = (canvas_w - w2) // 2, y1 + h1 + 12
     draw.text((x2 + 3, y2 + 3), line2, font=font2, fill=(0, 0, 0, 255))
-    draw.text((x2, y2), line2, font=font2, fill=(gd[0], gd[1], gd[2], 255))
-    return ImageClip(np.array(img)).set_start(start_t).set_duration(duration).set_position(((W - canvas_w) // 2, 1485))
+    draw.text((x2, y2), line2, font=font2, fill=(ac[0], ac[1], ac[2], 255))
+    return ImageClip(np.array(img)).set_start(start_t).set_duration(duration).set_position(((W - canvas_w) // 2, 1490))
 
 
 def make_top_progress_bar(total_duration, theme):
@@ -643,24 +653,24 @@ def make_top_progress_bar(total_duration, theme):
         fill_w = int(np.clip(t / total_duration, 0.0, 1.0) * W)
         if fill_w > 0:
             x_grad = np.linspace(0, 1, fill_w)
-            frame[:, :fill_w, 0] = np.clip(ac[0] + x_grad * (gd[0] - ac[0]), 0, 255).astype(np.uint8)
-            frame[:, :fill_w, 1] = np.clip(ac[1] + x_grad * (gd[1] - ac[1]), 0, 255).astype(np.uint8)
-            frame[:, :fill_w, 2] = np.clip(ac[2] + x_grad * (gd[2] - ac[2]), 0, 255).astype(np.uint8)
+            frame[:, :fill_w, 0] = np.clip(gd[0] + x_grad * (ac[0] - gd[0]), 0, 255).astype(np.uint8)
+            frame[:, :fill_w, 1] = np.clip(gd[1] + x_grad * (ac[1] - gd[1]), 0, 255).astype(np.uint8)
+            frame[:, :fill_w, 2] = np.clip(gd[2] + x_grad * (ac[2] - gd[2]), 0, 255).astype(np.uint8)
         return frame
     return VideoClip(make_frame, duration=total_duration).set_fps(30).set_position((0, 0))
 
 
 def build_smooth_fintech_bed(duration, vid_idx, work_dir, to_close):
     bed_wav = os.path.join(work_dir, "bg_pulse.wav")
-    f1 = 130.81 + (vid_idx - 5) * 11.0
+    f1 = 123.47 + (vid_idx - 10) * 12.5
     f2 = f1 * 1.5
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error",
         "-f", "lavfi", "-i", f"sine=frequency={f1:.2f}:sample_rate=44100:duration={duration}",
         "-f", "lavfi", "-i", f"sine=frequency={f2:.2f}:sample_rate=44100:duration={duration}",
         "-filter_complex",
-        "[0:a]tremolo=f=1.6:d=0.35,lowpass=f=280,volume=0.07[a0];"
-        "[1:a]tremolo=f=3.2:d=0.40,lowpass=f=360,volume=0.04[a1];"
+        "[0:a]tremolo=f=1.7:d=0.35,lowpass=f=280,volume=0.07[a0];"
+        "[1:a]tremolo=f=3.4:d=0.40,lowpass=f=360,volume=0.04[a1];"
         f"[a0][a1]amix=inputs=2:duration=first,afade=t=in:st=0:d=0.8,afade=t=out:st={duration - 2.3}:d=2.3",
         bed_wav
     ], check=True)
@@ -671,7 +681,7 @@ def build_smooth_fintech_bed(duration, vid_idx, work_dir, to_close):
 
 def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
     vid = cfg["id"]
-    print(f"\n🚀 Rendering Batch-2 Video #{vid}: {cfg['slug']} (Voice: {cfg['voice']}, Zoom: {cfg['zoom']}x)")
+    print(f"\n🚀 Rendering Batch-3 Video #{vid}: {cfg['slug']} (Voice: {cfg['voice']}, Zoom: {cfg['zoom']}x)")
     work_dir = f"tmp_v{vid}"
     os.makedirs(work_dir, exist_ok=True)
     to_close = []
@@ -709,20 +719,20 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         layers = [base_timeline]
 
         if assets["logo"]:
-            layers.append(ImageClip(assets["logo"]).resize(width=210).set_start(intro_dur).set_duration(body_dur).set_position((W - 255, 24)))
+            layers.append(ImageClip(assets["logo"]).resize(width=210).set_start(intro_dur).set_duration(body_dur).set_position((45, 24)))
 
         t_s1 = intro_dur
         t_s2 = intro_dur + d1
         t_s3 = intro_dur + d1 + d2 + d3
 
-        spin_pos = (W - 166, 232) if vid % 2 == 0 else (38, 232)
-        claim_pos = (30, 228) if vid % 2 == 0 else (W - 238, 228)
+        spin_pos = (38, 240) if vid % 2 == 1 else (W - 166, 240)
+        claim_pos = (W - 238, 236) if vid % 2 == 1 else (30, 236)
 
-        spin_clip = make_greenscreen_sticker(assets["spin"], 126, t_s1 + 0.3, 2.5, spin_pos, to_close)
+        spin_clip = make_greenscreen_sticker(assets["spin"], 126, t_s1 + 0.4, 2.4, spin_pos, to_close)
         if spin_clip is not None:
             layers.append(spin_clip)
 
-        claim_clip = make_greenscreen_sticker(assets["claim"], 210, t_s3 + 0.1, min(2.5, d4), claim_pos, to_close)
+        claim_clip = make_greenscreen_sticker(assets["claim"], 210, t_s3 + 0.15, min(2.4, d4), claim_pos, to_close)
         if claim_clip is not None:
             layers.append(claim_clip)
 
@@ -787,10 +797,10 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         gc.collect()
 
 
-def build_batch_two():
+def build_batch_three():
     screen_path = get_screen_recording()
     crop_box, raw_dur = get_video_info(screen_path)
-    print(f"📱 Loaded Original Video ({raw_dur:.1f}s) -> Rendering Batch 2 (Videos 06–10)...")
+    print(f"📱 Loaded Original Video ({raw_dur:.1f}s) -> Rendering Batch 3 (Videos 11–15)...")
 
     assets = {
         "intro": find_asset_file("fp-stream-intro-4s-alpha"),
@@ -806,8 +816,8 @@ def build_batch_two():
     for cfg in VIDEO_CONFIGS:
         render_single_video(cfg, screen_path, crop_box, raw_dur, assets)
         time.sleep(1.5)
-    print("\n🎉 Batch 2 (Videos 06–10) complete in outputs/")
+    print("\n🎉 Batch 3 (Videos 11–15) complete in outputs/")
 
 
 if __name__ == "__main__":
-    build_batch_two()
+    build_batch_three()
