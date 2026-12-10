@@ -11,7 +11,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-# আপনার নতুন 110 MB (1 min 54 sec) ভিডিওটির Google Drive লিংক:
+# আপনার 110 MB (1 min 54 sec) ভিডিওটির Google Drive লিংক:
 GDRIVE_SCREEN_LINK = "https://drive.google.com/file/d/1wB0moDKxJ7_u1XS6AKQzSj945UEWUfi3/view?usp=sharing"
 
 # Pillow 10+ compatibility fix for MoviePy 1.0.3
@@ -29,190 +29,191 @@ PHONE_W, PHONE_H = 660, 1240
 PHONE_X = (W - PHONE_W) // 2
 PHONE_Y = 224
 
-# ব্যাচ ৪ (ভিডিও ১৬–২০): ০.৫ সেকেন্ড প্রিসিশনে ফ্রেম-ভেরিফায়েড ক্লিন কাট (জিমেইল পপ-আপ, কল ব্যাজ, লোডিং বক্স ও ফুটার ১০০% বাদ)
+# ব্যাচ ৫ (ভিডিও ২১–২৫): ০.২৫ সেকেন্ড প্রিসিশনে ফ্রেম-ভেরিফায়েড ক্লিন কাট (জিমেইল মেনু, উইথড্রয়াল লাইন, কল ব্যাজ ও ফুটার ১০০% বাদ)
 VIDEO_CONFIGS = [
     {
-        "id": 16,
-        "slug": "16_faucetpay_reward_points_powerups",
-        "zoom": 1.04,
+        "id": 21,
+        "slug": "21_faucetpay_30day_earnings_analytics",
+        "zoom": 1.06,
         "segments": [
-            (88.2, 90.0, False),
-            (90.0, 91.6, False),
-            (91.6, 93.6, False),
-            (93.6, 95.0, False),
+            (57.45, 58.25, False),
+            (60.20, 60.95, False),
+            (60.95, 61.55, False),
+            (61.05, 61.55, False),
         ],
-        "voice": "en-US-SteffanNeural",
-        "broll": "fp-broll-ui-claim",
-        "theme": {"bg_top": (12, 16, 36), "bg_bot": (24, 34, 72), "glow": (22, 36, 68), "accent": (95, 195, 255), "gold": (255, 215, 70)},
-        "intro_l1": "FAUCETPAY REWARD POINTS (RP)",
-        "intro_l2": "DAILY STREAKS, BTC REDEEM & POWER-UPS",
-        "outro_l1": "START STACKING DAILY RP NOW",
-        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
-        "script": (
-            "Most users completely overlook the Reward Points page inside FaucetPay, even though it credits points automatically every single day you sign in. "
-            "FaucetPay is a crypto micro-wallet where ten Reward Points equal one Bitcoin satoshi. "
-            "First, your daily login streak grows by one point every consecutive day up to one hundred points daily, without even clicking a claim button. "
-            "Second, you can convert your entire RP balance straight into Bitcoin at a fixed rate once you hit the minimum. "
-            "Third, if you use Paid-to-Click, Offerwalls, or referrals, check the Power-up Shop to spend RP on twenty-four-hour earning boosts from ten percent all the way up. "
-            "Check my official link in the description to explore it."
-        ),
-        "headers": [
-            ("STEP 1 OF 3 • AUTO DAILY STREAK", "SIGN IN DAILY • 10 RP = 1 SATOSHI"),
-            ("STEP 2 OF 3 • REDEEM TO BITCOIN", "FIXED-RATE CONVERSION IN ONE TAP"),
-            ("STEP 3 OF 3 • 24H POWER-UP SHOP", "BOOST PTC, OFFERWALLS & REFERRALS"),
-        ],
-        "captions": [
-            ("STEP 1: FREE DAILY LOGIN POINTS", "AUTO-CREDITED EVERY SIGN-IN"),
-            ("STEP 2: REDEEM RP FOR BITCOIN", "CLEAR FIXED SATOSHI RATE"),
-            ("24H PTC & OFFERWALL BOOSTS", "+10% UP TO +1000% POWER-UPS"),
-            ("STEP 3: BOOST DAILY RP & REFERRALS!", "PICK ONE ACTIVE POWER-UP AT A TIME"),
-        ],
-    },
-    {
-        "id": 17,
-        "slug": "17_affiliate_program_marketing_kit",
-        "zoom": 1.04,
-        "segments": [
-            (12.8, 17.0, False),
-            (17.0, 21.4, False),
-            (21.4, 25.8, False),
-            (29.6, 32.2, False),
-        ],
-        "voice": "en-US-AriaNeural",
+        "voice": "en-US-AndrewNeural",
         "broll": "fp-broll-ui-balance",
-        "theme": {"bg_top": (10, 26, 24), "bg_bot": (18, 52, 48), "glow": (14, 48, 44), "accent": (75, 245, 200), "gold": (255, 220, 80)},
-        "intro_l1": "FAUCETPAY AFFILIATE HUB",
-        "intro_l2": "MARKETING KIT & MULTI-COIN COMMISSIONS",
-        "outro_l1": "EXPLORE THE AFFILIATE DASHBOARD",
+        "theme": {"bg_top": (10, 20, 38), "bg_bot": (18, 42, 74), "glow": (16, 40, 70), "accent": (75, 210, 255), "gold": (255, 205, 65)},
+        "intro_l1": "FAUCETPAY EARNINGS ANALYTICS",
+        "intro_l2": "TRACK 30-DAY PAYOUTS & DAILY AVERAGE",
+        "outro_l1": "MONITOR YOUR STATS ON FAUCETPAY",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "If you already share crypto tools with friends or followers, FaucetPay has a built-in Affiliate dashboard that tracks everything automatically. "
-            "Inside this crypto micro-wallet, over nine hundred twenty-seven thousand dollars in referral payouts have already settled across the network. "
-            "First, grab your default invitation link or create custom tracking links to see which channel performs best. "
-            "Second, open the built-in Marketing Kit—it gives you ready-to-post banners, social posts, and motion ads in fifteen languages with your code already embedded. "
-            "Third, check the Recent Commissions feed to see live payouts settling in USDT, PEPE, Feyorra, and Bitcoin that you can redeem anytime. "
-            "My official link is down in the description."
+            "If you collect crypto rewards from several faucets and tasks, guessing how much you actually made each week gets messy fast. "
+            "Inside FaucetPay's micro-wallet dashboard, built-in analytics track every credit automatically. "
+            "First, check Today's Earnings and the Payouts Received ring to see your weekly total and active claim streak at a glance. "
+            "Second, scroll to Top Balances where your leading coins like USDT, Litecoin, and Polygon stay neatly ranked by value. "
+            "Third, review the thirty-day earnings graph—it calculates your daily average, highlights your single best payout day, and counts your active days automatically. "
+            "Try this dashboard using my official link in the description."
         ),
         "headers": [
-            ("STEP 1 OF 3 • GRAB REFERRAL LINK", "CUSTOM TRACKING LINKS BY CHANNEL"),
-            ("STEP 2 OF 3 • BUILT-IN MARKETING KIT", "BANNERS & VIDEO ADS IN 15 LANGUAGES"),
-            ("STEP 3 OF 3 • LIVE COMMISSION FEED", "REDEEM MULTI-COIN REWARDS ANYTIME"),
+            ("STEP 1 OF 3 • LIVE PAYOUT RING", "TODAY'S EARNINGS & WEEKLY TOTAL"),
+            ("STEP 2 OF 3 • TOP COIN BALANCES", "USDT, LTC & POL RANKED BY VALUE"),
+            ("STEP 3 OF 3 • 30-DAY GRAPH", "DAILY AVERAGE & BEST PAYOUT DAY"),
         ],
         "captions": [
-            ("STEP 1: SHARE YOUR UNIQUE LINK", "EARN ACROSS FAUCETS, PTC & MORE"),
-            ("STEP 2: READY-MADE MARKETING KIT", "HTML5 BANNERS & MOTION ADS"),
-            ("OVER $927,000+ PAID NETWORK-WIDE", "LIVE RUNNING PAYOUT COUNTER"),
-            ("STEP 3: TRACK LIVE COMMISSIONS!", "SETTLES IN USDT, PEPE, FEY & BTC"),
+            ("STEP 1: NO MORE GUESSWORK", "TRACK WEEKLY PAYOUTS LIVE"),
+            ("STEP 2: CLEAN TOP BALANCES", "SPOT YOUR LARGEST COIN HOLDINGS"),
+            ("30-DAY EARNINGS LINE CHART", "AUTO DAILY AVERAGE & BEST DAY"),
+            ("STEP 3: STAY CONSISTENT!", "MONITOR ACTIVE DAYS OF 30"),
         ],
     },
     {
-        "id": 18,
-        "slug": "18_feyorra_staking_lp_pools_guide",
-        "zoom": 1.05,
+        "id": 22,
+        "slug": "22_fey_utility_tiers_and_airdrops",
+        "zoom": 1.07,
         "segments": [
-            (103.3, 104.9, False),
-            (37.5, 39.5, False),
-            (39.5, 41.8, False),
-            (41.8, 43.7, False),
+            (59.50, 60.25, False),
+            (65.30, 67.10, False),
+            (67.10, 68.50, False),
+            (72.60, 75.00, False),
         ],
-        "voice": "en-GB-RyanNeural",
+        "voice": "en-US-AvaNeural",
         "broll": "fp-broll-ui-swap",
-        "theme": {"bg_top": (26, 12, 34), "bg_bot": (50, 20, 68), "glow": (44, 18, 62), "accent": (215, 120, 255), "gold": (255, 215, 75)},
-        "intro_l1": "FAUCETPAY STAKING & LP POOLS",
-        "intro_l2": "FEYORRA POOLED VS FLEXIBLE DEFI LP",
-        "outro_l1": "CHECK LIVE STAKING POOLS NOW",
+        "theme": {"bg_top": (8, 28, 22), "bg_bot": (16, 56, 44), "glow": (14, 52, 40), "accent": (80, 250, 185), "gold": (255, 220, 80)},
+        "intro_l1": "FEY UTILITY & AIRDROPS HUB",
+        "intro_l2": "HOW FEY & BTC TOKEN DROPS WORK",
+        "outro_l1": "CHECK YOUR AIRDROPS TAB NOW",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "If you hold Feyorra or small crypto balances on FaucetPay, you can check live staking and liquidity pools without leaving your micro-wallet. "
-            "Here is how I review the options inside the Stake tab before committing anything. "
-            "First, check the top dashboard to monitor your total staked assets, daily profit, and thirty-day returns all in one place. "
-            "Second, use the filter pills to compare Pooled, Native, and Liquidity products, or sort strictly by Flexible versus Fixed lockups. "
-            "Third, inspect each card's specs—like Feyorra Pooled showing twenty-four point three six percent APR with a fifty-five-day lockup and one FEY minimum, or flexible BNB and TON liquidity pairs. "
+            "Did you know FaucetPay has a dedicated Airdrops tab tied directly to your platform activity and Feyorra Utility level? "
+            "Feyorra, or FEY, is the utility token across the FaucetPay micro-wallet ecosystem. "
+            "First, check your FEY Utility card right on the main Dashboard to see your current level and exactly how many FEY tokens unlock Tier One. "
+            "Second, open the Airdrops tab to browse past and active token drops allocated for Fey Utility Levels two and three, staking campaigns, and game events. "
+            "Third, check each drop's requirements—some reward staking FEY while others distribute Bitcoin drops—and claim any eligible allocation straight to your balance. "
             "Explore it using my official link in the description."
         ),
         "headers": [
-            ("STEP 1 OF 3 • STAKING OVERVIEW", "TRACK DAILY & 30-DAY PROFIT LIVE"),
-            ("STEP 2 OF 3 • FILTER POOL TYPES", "POOLED • NATIVE • FLEXIBLE LP"),
-            ("STEP 3 OF 3 • CHECK LOCKUP & APR", "1 FEY MIN POOLED OR FLEXIBLE LP"),
+            ("STEP 1 OF 3 • CHECK FEY UTILITY", "VIEW CURRENT LEVEL & TIER TARGET"),
+            ("STEP 2 OF 3 • OPEN AIRDROPS TAB", "FEY UTILITY, STAKING & BTC DROPS"),
+            ("STEP 3 OF 3 • VERIFY ELIGIBILITY", "DIRECT WALLET CLAIM WHEN ACTIVE"),
         ],
         "captions": [
-            ("STEP 1: ALL STAKING IN ONE WALLET", "NO EXTERNAL DEFI WALLET SETUP"),
-            ("STEP 2: FILTER FIXED VS FLEXIBLE", "MATCH YOUR OWN LOCKUP COMFORT"),
-            ("FEYORRA POOLED: 1 FEY MINIMUM", "CHECK LIVE APR & POOL FILL %"),
-            ("STEP 3: COMPARE BNB & TON LP!", "FLEXIBLE LIQUIDITY OPTIONS LIVE"),
+            ("STEP 1: TRACK YOUR FEY UTILITY", "CLEAR LOCK THRESHOLD TO TIER UP"),
+            ("STEP 2: DEDICATED AIRDROPS HUB", "ALLOCATED BY PLATFORM ACTIVITY"),
+            ("FEY & BITCOIN AIRDROP EVENTS", "CLEAR DATES & ENTRY CRITERIA"),
+            ("STEP 3: DIRECT BALANCE CREDIT!", "NO EXTERNAL CLAIM GAS FEES"),
         ],
     },
     {
-        "id": 19,
-        "slug": "19_offerwall_usdp_to_usdt_guide",
+        "id": 23,
+        "slug": "23_faucet_as_a_service_faas_deep_dive",
         "zoom": 1.05,
         "segments": [
-            (103.5, 105.0, False),
-            (105.0, 106.5, False),
-            (107.0, 107.8, False),
-            (107.8, 108.6, False),
+            (49.50, 51.70, False),
+            (53.20, 54.80, False),
+            (54.80, 56.00, False),
+            (56.00, 57.20, False),
         ],
-        "voice": "en-US-MichelleNeural",
+        "voice": "en-IE-ConnorNeural",
         "broll": "fp-broll-ui-claim",
-        "theme": {"bg_top": (28, 12, 16), "bg_bot": (56, 22, 32), "glow": (52, 20, 28), "accent": (255, 105, 125), "gold": (255, 220, 80)},
-        "intro_l1": "FAUCETPAY OFFERWALL EXPLAINED",
-        "intro_l2": "HOW USDP CONVERTS TO USDT IN 1 TAP",
-        "outro_l1": "BROWSE VETTED OFFERWALLS NOW",
+        "theme": {"bg_top": (30, 10, 18), "bg_bot": (60, 20, 36), "glow": (54, 18, 32), "accent": (255, 115, 145), "gold": (255, 215, 70)},
+        "intro_l1": "FAUCET-AS-A-SERVICE ($5/MO)",
+        "intro_l2": "LAUNCH A CRYPTO FAUCET WITH ZERO CODE",
+        "outro_l1": "EXPLORE FAUCET OWNER TOOLS",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "If small faucet clicks feel too slow, FaucetPay also includes a dedicated Offerwall tab with surveys, app tasks, and mobile games inside its micro-wallet. "
-            "Here is how the USDP payout system actually works so there is zero confusion. "
-            "First, open the Earn menu and tap Offerwall to access vetted partner providers like TimeWall, Monlix, and CPX Research right inside one tab. "
-            "Second, completed tasks credit your account in USDP, where one hundred USDP equals exactly one USDT. "
-            "Third, once you collect at least one USDP, tap Convert all to USDT and it moves straight into your main wallet balance with full history logged. "
-            "Try it using my official link in the description."
+            "Building a crypto faucet from scratch usually requires web hosting, custom code, and heavy bot protection—but FaucetPay now offers Faucet-as-a-Service right inside your dashboard. "
+            "Here is what comes bundled in their hosted builder for five dollars a month. "
+            "First, there is no server setup or coding required: FaucetPay hosts the entire site while you control the rewards and branding from the Faucet Owner Dashboard. "
+            "Second, it includes built-in FPShield anti-fraud protection, offerwalls, ad networks, and arcade games out of the box. "
+            "Third, every user claim settles through instant micro-payouts straight into FaucetPay wallets. "
+            "Check out the dashboard yourself using my official link in the description."
         ),
         "headers": [
-            ("STEP 1 OF 3 • OPEN OFFERWALL TAB", "TIMEWALL • MONLIX • CPX RESEARCH"),
-            ("STEP 2 OF 3 • UNDERSTAND USDP", "100 USDP = 1.00 USDT FIXED RATE"),
-            ("STEP 3 OF 3 • CONVERT TO USDT", "1-TAP TRANSFER FROM 1 USDP MIN"),
+            ("STEP 1 OF 3 • NO-CODE HOSTING", "LAUNCH IN MINUTES FOR $5/MONTH"),
+            ("STEP 2 OF 3 • BUILT-IN TOOLKIT", "FPSHIELD ANTI-FRAUD + OFFERWALLS"),
+            ("STEP 3 OF 3 • OWNER DASHBOARD", "INSTANT MICRO-PAYOUTS INCLUDED"),
         ],
         "captions": [
-            ("STEP 1: HIGHER-PAYING TASK HUB", "SURVEYS, SIGN-UPS & MOBILE GAMES"),
-            ("VETTED PARTNER PROVIDERS", "TIMEWALL, MONLIX & CPX RESEARCH"),
-            ("STEP 2: SIMPLE USDP MATH", "100 USDP = EXACTLY 1 USDT"),
-            ("STEP 3: 1-TAP CONVERT TO USDT!", "CREDITS STRAIGHT TO MAIN WALLET"),
+            ("STEP 1: ZERO SERVERS OR CODING", "FULLY HOSTED BY FAUCETPAY"),
+            ("STEP 2: FPSHIELD ANTI-FRAUD", "AD NETWORKS, GAMES & OFFERWALLS"),
+            ("DEDICATED OWNER DASHBOARD", "CREATE & MANAGE IN ONE PLACE"),
+            ("STEP 3: INSTANT USER PAYOUTS!", "LOCK IN $5/MO LAUNCH PRICING"),
         ],
     },
     {
-        "id": 20,
-        "slug": "20_launch_crypto_faucet_and_airdrops",
-        "zoom": 1.04,
+        "id": 24,
+        "slug": "24_content_creator_0_to_100_scoring",
+        "zoom": 1.06,
         "segments": [
-            (0.4, 4.0, False),
-            (4.8, 8.0, False),
-            (50.2, 56.2, False),
-            (72.0, 77.5, False),
+            (0.00, 1.50, False),
+            (2.60, 4.60, False),
+            (4.90, 5.80, False),
+            (6.80, 8.25, False),
         ],
-        "voice": "en-US-RogerNeural",
+        "voice": "en-US-EmmaNeural",
         "broll": "fp-broll-ui-balance",
-        "theme": {"bg_top": (12, 22, 14), "bg_bot": (24, 46, 26), "glow": (20, 44, 24), "accent": (140, 250, 95), "gold": (255, 220, 75)},
-        "intro_l1": "3 HIDDEN FAUCETPAY TOOLS",
-        "intro_l2": "CREATOR HUB, $5 FAUCET BUILDER & AIRDROPS",
-        "outro_l1": "EXPLORE ALL FAUCETPAY FEATURES",
+        "theme": {"bg_top": (22, 12, 36), "bg_bot": (44, 24, 72), "glow": (38, 22, 66), "accent": (175, 130, 255), "gold": (105, 245, 200)},
+        "intro_l1": "FAUCETPAY CONTENT CREATOR",
+        "intro_l2": "0–100 QUALITY SCORING & USDT REWARDS",
+        "outro_l1": "JOIN THE CREATOR PROGRAM",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "Most beginners think FaucetPay is just a basic wallet for tiny claims, but there are three extra tools inside the dashboard worth knowing about. "
-            "First, under Content Creator, you can post honest tutorials about FaucetPay with your personal tag—every submission gets scored from zero to one hundred and pays directly in USDT. "
-            "Second, on the main Dashboard, their new Faucet-as-a-Service tool lets anyone launch a hosted crypto faucet for five dollars a month with built-in anti-fraud and zero coding. "
-            "Third, check the Airdrops tab to track FEY token drops allocated based on your platform activity and Fey Utility level. "
-            "Check out all of these using my official link in the description."
+            "If you already create crypto walkthroughs or short tutorials, FaucetPay lets you earn USDT directly through its built-in Content Creator program. "
+            "Backed by two-factor security, instant zero-fee peer transfers, and over six hundred verified faucets, the platform rewards honest educational posts. "
+            "First, publish helpful content about FaucetPay on the platforms you already use and include your unique personal creator tag. "
+            "Second, submit your public link inside FaucetPay—that single tag ties every post directly to your account. "
+            "Third, each submission gets scored from zero to one hundred for quality, and higher scores release larger USDT payouts straight into your micro-wallet. "
+            "Start exploring with my official link in the description."
         ),
         "headers": [
-            ("TOOL 1 OF 3 • CONTENT CREATOR", "SCORED 0–100 • PAID IN USDT"),
-            ("TOOL 2 OF 3 • $5/MO FAUCET BUILDER", "NO-CODE HOSTED FAUCET + ANTI-FRAUD"),
-            ("TOOL 3 OF 3 • FEY AIRDROPS TAB", "TRACK ACTIVITY & UTILITY DROPS"),
+            ("STEP 1 OF 3 • PUBLISH & TAG", "USE YOUR PERSONAL CREATOR TAG"),
+            ("STEP 2 OF 3 • SUBMIT YOUR LINK", "WORKS ON PLATFORMS YOU ALREADY USE"),
+            ("STEP 3 OF 3 • 0–100 QUALITY SCORE", "BETTER POSTS EARN MORE IN USDT"),
         ],
         "captions": [
-            ("1.43M+ ACTIVE MICRO-WALLETS", "WAY MORE THAN JUST FAUCET CLAIMS"),
-            ("TOOL 1: GET PAID TO CREATE", "SCORED 0–100 WITH CREATOR TAG"),
-            ("TOOL 2: LAUNCH YOUR OWN FAUCET", "$5/MONTH HOSTED WITH ZERO CODING"),
-            ("TOOL 3: CHECK FEY AIRDROPS!", "TOKEN DROPS TIED TO UTILITY LEVEL"),
+            ("2FA SECURITY & 600+ FAUCETS", "300M+ MICRO-REWARDS ALREADY PAID"),
+            ("STEP 1: SHARE HONEST TUTORIALS", "WALK THROUGH REAL FEATURES"),
+            ("STEP 2: ONE PERSONAL TAG", "TIES EVERY POST TO YOUR WALLET"),
+            ("STEP 3: SCORED 0 TO 100!", "REWARDS LAND DIRECTLY IN USDT"),
+        ],
+    },
+    {
+        "id": 25,
+        "slug": "25_daily_claim_streak_and_rp_strategy",
+        "zoom": 1.07,
+        "segments": [
+            (57.70, 58.30, False),
+            (88.60, 90.00, False),
+            (90.00, 91.90, False),
+            (91.90, 93.90, False),
+        ],
+        "voice": "en-NZ-MitchellNeural",
+        "broll": "fp-broll-ui-claim",
+        "theme": {"bg_top": (26, 16, 10), "bg_bot": (52, 32, 18), "glow": (48, 28, 16), "accent": (255, 145, 80), "gold": (110, 240, 215)},
+        "intro_l1": "DAILY STREAK & RP STRATEGY",
+        "intro_l2": "AVOID THE POWER-UP STACKING MISTAKE",
+        "outro_l1": "START YOUR DAILY RP STREAK",
+        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
+        "script": (
+            "Consistency pays off quietly on FaucetPay if you combine your daily claim streak with smart Reward Points management. "
+            "Here are three rules to keep in mind inside the FaucetPay micro-wallet. "
+            "First, check your Claim Streak grid on the dashboard and sign in daily—your automatic RP login streak climbs by one point every consecutive day, capped at one hundred RP daily plus any FEY-utility stake bonus. "
+            "Second, remember the fixed conversion math: ten Reward Points equal one Bitcoin satoshi whenever you choose to redeem to BTC. "
+            "Third, before buying a twenty-four-hour Power-up boost for Offerwalls, Daily RP, or Referrals, note that only one Power-up can run at a time—stacking isn't possible. "
+            "Check my official link in the description to get started."
+        ),
+        "headers": [
+            ("RULE 1 OF 3 • PROTECT YOUR STREAK", "+1 RP DAILY UP TO 100 RP CAP"),
+            ("RULE 2 OF 3 • KNOW THE BTC MATH", "10 RP = 1 BITCOIN SATOSHI FIXED"),
+            ("RULE 3 OF 3 • NO STACKING RULE", "ONLY 1 ACTIVE 24H POWER-UP AT ONCE"),
+        ],
+        "captions": [
+            ("RULE 1: CHECK YOUR CLAIM STREAK", "AUTO-CREDITED EVERY DAILY LOGIN"),
+            ("CLIMBS UP TO 100 RP PER DAY", "PLUS FEY-UTILITY STAKE BONUS"),
+            ("RULE 2: 10 RP = 1 SATOSHI", "REDEEM TO BITCOIN AT FIXED RATE"),
+            ("RULE 3: PICK 1 POWER-UP ONLY!", "TIME 24H BOOSTS FOR ACTIVE DAYS"),
         ],
     },
 ]
@@ -276,7 +277,7 @@ def get_video_info(video_path):
         return (0, 117, 1080, 2223), raw_dur
     fh, fw, _ = frame.shape
     if fh > fw:
-        # ওপরের স্ট্যাটাস বার (সবুজ কল টাইমার, ঘড়ি, লাল ডট) ও নিচের নেভিগেশন বার ১০০% ক্রপ
+        # ওপরের স্ট্যাটাস বার (সবুজ কল ব্যাজ, ঘড়ি, লাল ডট) ও নিচের নেভিগেশন বার ১০০% ক্রপ
         y1 = int(fh * 0.050)
         y2 = int(fh * 0.950)
         return (0, y1, fw, y2), raw_dur
@@ -335,7 +336,7 @@ def fit_font(draw, text, max_w, start_size):
 
 
 def generate_auto_voice(script_text, voice_name, work_dir):
-    """Generates natural sentence-by-sentence neural voice with micro speed/pitch variation and breathing pauses."""
+    """Generates natural sentence-by-sentence neural voice at 48 kHz with micro speed/pitch variation."""
     final_raw = os.path.join(work_dir, "tts_raw.wav")
     sentences = [s.strip() for s in re.split(r'(?<=[.!?])\s+', script_text.strip()) if s.strip()]
 
@@ -367,7 +368,7 @@ def generate_auto_voice(script_text, voice_name, work_dir):
             pad_ms = rng.randint(150, 260)
             subprocess.run([
                 "ffmpeg", "-y", "-loglevel", "error", "-i", c_mp3,
-                "-ac", "2", "-ar", "44100",
+                "-ac", "2", "-ar", "48000",
                 "-af", f"silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB,apad=pad_dur={pad_ms / 1000.0:.3f}",
                 c_wav
             ], check=True)
@@ -398,13 +399,13 @@ def generate_auto_voice(script_text, voice_name, work_dir):
 
 
 def humanize_voice_for_review(voice_path, work_dir):
-    """Simulates a real smartphone/lavalier mic recording inside a quiet home room."""
+    """Simulates a clean smartphone/lavalier mic recording at 48 kHz for YouTube specs."""
     raw_wav = os.path.join(work_dir, "voice_clean.wav")
     human_wav = os.path.join(work_dir, "voice_human.wav")
 
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-i", voice_path,
-        "-vn", "-ac", "2", "-ar", "44100",
+        "-vn", "-ac", "2", "-ar", "48000",
         "-af", (
             "highpass=f=85,lowpass=f=9600,"
             "equalizer=f=180:t=q:w=1.2:g=2.4,"
@@ -422,11 +423,12 @@ def humanize_voice_for_review(voice_path, work_dir):
 
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-i", raw_wav,
-        "-f", "lavfi", "-i", f"anoisesrc=color=brown:amplitude=0.0085:duration={dur + 0.2}",
+        "-f", "lavfi", "-i", f"anoisesrc=color=brown:amplitude=0.0085:sample_rate=48000:duration={dur + 0.2}",
         "-filter_complex",
         f"[0:a]afade=t=out:st={max(0.5, dur - 0.25)}:d=0.25[v];"
         f"[1:a]highpass=f=60,lowpass=f=900[room];"
         f"[v][room]amix=inputs=2:duration=first:weights=1 0.30",
+        "-ar", "48000",
         human_wav
     ], check=True)
     return AudioFileClip(human_wav)
@@ -500,12 +502,12 @@ def prepare_broll_backdrop_reader(broll_path, total_dur, work_dir, to_close):
     return clip
 
 
-def prepare_crystal_phone_clip(screen_path, seg_idx, start_t, end_t, blur_deposit, zoom_factor, raw_dur, crop_box, target_dur, stage_offset_t, broll_clip, stage_pack, work_dir, to_close):
+def prepare_crystal_phone_clip(screen_path, vid_id, seg_idx, start_t, end_t, blur_deposit, zoom_factor, raw_dur, crop_box, target_dur, stage_offset_t, broll_clip, stage_pack, work_dir, to_close):
     base_rgb, bezel_rgb, bezel_alpha, screen_alpha = stage_pack
-    safe_start = min(max(0.0, start_t), max(0.0, raw_dur - 1.0))
-    safe_end = min(max(safe_start + 0.7, end_t), raw_dur - 0.05)
-    src_dur = max(0.7, safe_end - safe_start)
-    pts_factor = min(13.0, max(0.65, target_dur / src_dur))
+    safe_start = min(max(0.0, start_t), max(0.0, raw_dur - 0.6))
+    safe_end = min(max(safe_start + 0.35, end_t), raw_dur - 0.05)
+    src_dur = max(0.35, safe_end - safe_start)
+    pts_factor = min(24.0, max(0.65, target_dur / src_dur))
 
     x1, y1, x2, y2 = crop_box
     base_cw = max(2, (x2 - x1) // 2 * 2)
@@ -522,7 +524,7 @@ def prepare_crystal_phone_clip(screen_path, seg_idx, start_t, end_t, blur_deposi
         f"setpts={pts_factor:.6f}*PTS,fps=30,"
         f"crop={cw}:{ch}:{zx}:{zy},"
         f"scale={PHONE_W}:{PHONE_H}:flags=lanczos,"
-        f"unsharp=3:3:0.55:3:3:0.0,eq=contrast=1.04:brightness=0.015:saturation=1.04"
+        f"unsharp=3:3:0.55:3:3:0.0,eq=contrast=1.05:brightness=0.015:saturation=1.05"
     )
     # -an নিশ্চিত করে যে আসল ভিডিওর ফোনের কলের কোনো অডিও ফাইনাল ক্লিপে থাকবে না
     subprocess.run([
@@ -543,8 +545,12 @@ def prepare_crystal_phone_clip(screen_path, seg_idx, start_t, end_t, blur_deposi
         if screen.shape[0] != PHONE_H or screen.shape[1] != PHONE_W:
             screen = cv2.resize(screen, (PHONE_W, PHONE_H), interpolation=cv2.INTER_LANCZOS4)
 
+        # অল্টারনেটিং জুম-ইন / জুম-আউট মোশন যাতে ব্যাচ ৪ থেকে ফ্রেম সিগনেচার পুরোপুরি আলাদা থাকে
         progress = np.clip(t / max(0.1, target_dur), 0.0, 1.0)
-        dyn_z = 1.0 + 0.03 * progress
+        if (vid_id + seg_idx) % 2 == 0:
+            dyn_z = 1.0 + 0.035 * progress
+        else:
+            dyn_z = 1.035 - 0.035 * progress
         nw = int(PHONE_W / dyn_z)
         nh = int(PHONE_H / dyn_z)
         ox = (PHONE_W - nw) // 2
@@ -555,7 +561,7 @@ def prepare_crystal_phone_clip(screen_path, seg_idx, start_t, end_t, blur_deposi
         if broll_clip is not None:
             bt = min(stage_offset_t + t, max(0.0, broll_clip.duration - 0.05))
             bframe = broll_clip.get_frame(bt).astype(np.float32)
-            canvas_f = canvas_f * 0.82 + bframe * 0.18
+            canvas_f = canvas_f * 0.80 + bframe * 0.20
         canvas_f = bezel_rgb * bezel_alpha + canvas_f * (1.0 - bezel_alpha)
         canvas = np.clip(canvas_f, 0, 255).astype(np.uint8)
         roi = canvas[PHONE_Y:PHONE_Y + PHONE_H, PHONE_X:PHONE_X + PHONE_W].astype(np.float32)
@@ -652,16 +658,17 @@ def make_top_progress_bar(total_duration, theme):
 
 def build_smooth_fintech_bed(duration, vid_idx, work_dir, to_close):
     bed_wav = os.path.join(work_dir, "bg_pulse.wav")
-    f1 = 118.0 + (vid_idx - 15) * 13.0
+    f1 = 112.0 + (vid_idx - 20) * 14.0
     f2 = f1 * 1.5
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error",
-        "-f", "lavfi", "-i", f"sine=frequency={f1:.2f}:sample_rate=44100:duration={duration}",
-        "-f", "lavfi", "-i", f"sine=frequency={f2:.2f}:sample_rate=44100:duration={duration}",
+        "-f", "lavfi", "-i", f"sine=frequency={f1:.2f}:sample_rate=48000:duration={duration}",
+        "-f", "lavfi", "-i", f"sine=frequency={f2:.2f}:sample_rate=48000:duration={duration}",
         "-filter_complex",
-        "[0:a]tremolo=f=1.7:d=0.35,lowpass=f=280,volume=0.07[a0];"
-        "[1:a]tremolo=f=3.4:d=0.40,lowpass=f=360,volume=0.04[a1];"
+        "[0:a]tremolo=f=1.6:d=0.35,lowpass=f=280,volume=0.07[a0];"
+        "[1:a]tremolo=f=3.2:d=0.40,lowpass=f=360,volume=0.04[a1];"
         f"[a0][a1]amix=inputs=2:duration=first,afade=t=in:st=0:d=0.8,afade=t=out:st={duration - 2.3}:d=2.3",
+        "-ar", "48000",
         bed_wav
     ], check=True)
     clip = AudioFileClip(bed_wav).volumex(0.14)
@@ -671,7 +678,7 @@ def build_smooth_fintech_bed(duration, vid_idx, work_dir, to_close):
 
 def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
     vid = cfg["id"]
-    print(f"\n🚀 Rendering Batch-4 Video #{vid}: {cfg['slug']} (Voice: {cfg['voice']})")
+    print(f"\n🚀 Rendering Batch-5 Video #{vid}: {cfg['slug']} (Voice: {cfg['voice']})")
     work_dir = f"tmp_v{vid}"
     os.makedirs(work_dir, exist_ok=True)
     to_close = []
@@ -700,7 +707,7 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         for idx, ((st_s, en_s, do_blur), seg_dur, off_t) in enumerate(zip(cfg["segments"], durs, offsets), start=1):
             body_clips.append(
                 prepare_crystal_phone_clip(
-                    screen_path, idx, st_s, en_s, do_blur, cfg["zoom"], raw_dur, crop_box, seg_dur, off_t, broll_clip, stage_pack, work_dir, to_close
+                    screen_path, vid, idx, st_s, en_s, do_blur, cfg["zoom"], raw_dur, crop_box, seg_dur, off_t, broll_clip, stage_pack, work_dir, to_close
                 )
             )
         c_outro = build_animated_stream_card(assets["outro"], assets["logo"], "outro", outro_dur, cfg["outro_l1"], cfg["outro_l2"], base_rgb, theme, work_dir, to_close)
@@ -709,14 +716,14 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         layers = [base_timeline]
 
         if assets["logo"]:
-            layers.append(ImageClip(assets["logo"]).resize(width=210).set_start(intro_dur).set_duration(body_dur).set_position((W - 255, 24)))
+            layers.append(ImageClip(assets["logo"]).resize(width=210).set_start(intro_dur).set_duration(body_dur).set_position((45, 24)))
 
         t_s1 = intro_dur
         t_s2 = intro_dur + d1
         t_s3 = intro_dur + d1 + d2 + d3
 
-        spin_pos = (38, 240) if vid % 2 == 0 else (W - 166, 240)
-        claim_pos = (W - 238, 236) if vid % 2 == 0 else (30, 236)
+        spin_pos = (W - 166, 240) if vid % 2 == 1 else (38, 240)
+        claim_pos = (30, 236) if vid % 2 == 1 else (W - 238, 236)
 
         spin_clip = make_greenscreen_sticker(assets["spin"], 126, t_s1 + 0.4, 2.4, spin_pos, to_close)
         if spin_clip is not None:
@@ -769,10 +776,12 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
             fps=30,
             codec="libx264",
             audio_codec="aac",
+            audio_fps=48000,
+            audio_bitrate="192k",
             preset="fast",
             bitrate="12000k",
             threads=4,
-            ffmpeg_params=["-pix_fmt", "yuv420p", "-movflags", "+faststart"]
+            ffmpeg_params=["-pix_fmt", "yuv420p", "-profile:v", "high", "-g", "15", "-movflags", "+faststart"]
         )
         final_video.close()
         final_audio.close()
@@ -787,10 +796,10 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         gc.collect()
 
 
-def build_batch_four():
+def build_batch_five():
     screen_path = get_screen_recording()
     crop_box, raw_dur = get_video_info(screen_path)
-    print(f"📱 Loaded 110MB Video ({raw_dur:.1f}s) -> Rendering Batch 4 (Videos 16–20)...")
+    print(f"📱 Loaded 110MB Video ({raw_dur:.1f}s) -> Rendering Batch 5 (Videos 21–25)...")
 
     assets = {
         "intro": find_asset_file("fp-stream-intro-4s-alpha"),
@@ -806,8 +815,8 @@ def build_batch_four():
     for cfg in VIDEO_CONFIGS:
         render_single_video(cfg, screen_path, crop_box, raw_dur, assets)
         time.sleep(1.5)
-    print("\n🎉 Batch 4 (Videos 16–20) complete in outputs/")
+    print("\n🎉 Batch 5 (Videos 21–25) complete in outputs/")
 
 
 if __name__ == "__main__":
-    build_batch_four()
+    build_batch_five()
