@@ -14,6 +14,9 @@ from PIL import Image, ImageDraw, ImageFont
 # আপনার 110 MB (1 min 54 sec) ভিডিওটির Google Drive লিংক:
 GDRIVE_SCREEN_LINK = "https://drive.google.com/file/d/1wB0moDKxJ7_u1XS6AKQzSj945UEWUfi3/view?usp=sharing"
 
+# চ্যানেলের একটাই মেইন ন্যাচারাল ভয়েস (ফিমেল মেইন ভয়েস চাইলে শুধু "en-US-AvaNeural" করে দিন):
+MAIN_CREATOR_VOICE = "en-US-AndrewNeural"
+
 # Pillow 10+ compatibility fix for MoviePy 1.0.3
 if not hasattr(Image, 'ANTIALIAS'):
     Image.ANTIALIAS = Image.LANCZOS
@@ -25,194 +28,194 @@ from moviepy.editor import (
 
 W, H = 1080, 1920
 OUTPUT_DIR = "outputs"
-PHONE_W, PHONE_H = 660, 1240
+PHONE_W, PHONE_H = 672, 1256
 PHONE_X = (W - PHONE_W) // 2
-PHONE_Y = 224
+PHONE_Y = 220
 
-# ব্যাচ ৬ (ভিডিও ২৬–৩০): ফ্রেম-বাই-ফ্রেম অডিটেড ক্লিন কাট (জিমেইল পপ-আপ, রেফারেল টেবিল, উইথড্রয়াল, লোডিং বক্স ও কল অডিও ১০০% বাদ)
+# ব্যাচ ৭ (ভিডিও ৩১–৩৫): ডিপ-স্ক্যানড ক্লিন কাট (লোডিং বক্স, ব্রাউজার বার, জিমেইল পপ-আপ, ফুটার ও কল অডিও ১০০% বাদ)
 VIDEO_CONFIGS = [
     {
-        "id": 26,
-        "slug": "26_four_ways_to_earn_on_faucetpay",
+        "id": 31,
+        "slug": "31_faucetpay_1m_rp_btc_minimum_explained",
         "zoom": 1.05,
         "segments": [
-            (103.85, 104.70, False),
-            (104.70, 105.60, False),
-            (105.60, 106.65, False),
-            (106.85, 107.55, False),
+            (89.45, 90.05, False),
+            (90.05, 90.65, False),
+            (91.85, 92.95, False),
+            (93.45, 94.65, False),
         ],
-        "voice": "en-US-BrianNeural",
+        "voice": MAIN_CREATOR_VOICE,
         "broll": "fp-broll-ui-claim",
-        "theme": {"bg_top": (10, 26, 36), "bg_bot": (18, 52, 70), "glow": (14, 48, 66), "accent": (70, 230, 255), "gold": (255, 215, 70)},
-        "intro_l1": "FAUCETPAY EARN HUB TOUR",
-        "intro_l2": "4 WAYS TO EARN IN ONE MICRO-WALLET",
-        "outro_l1": "EXPLORE THE EARN HUB NOW",
+        "theme": {"bg_top": (12, 14, 34), "bg_bot": (22, 30, 68), "glow": (20, 34, 72), "accent": (90, 210, 255), "gold": (255, 210, 65)},
+        "intro_l1": "REWARD POINTS TO BITCOIN",
+        "intro_l2": "THE 1,000,000 RP MINIMUM EXPLAINED",
+        "outro_l1": "CHECK YOUR RP BALANCE NOW",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "If you open FaucetPay and only click one tab, you are missing most of what the Earn Hub actually offers. "
-            "Inside this crypto micro-wallet, every reward settles straight to your balance with no separate withdrawal needed. "
-            "First, under Faucets, you can claim from over six hundred verified partners while tracking streaks and saving favorites. "
-            "Second, Paid-to-Click lets you view short twenty-five to forty-five second ads with dozens of fresh campaigns ready daily. "
-            "Third, Offerwalls pay USDP for surveys and mobile games where one hundred USDP equals one USDT, while Content Creator rewards quality posts directly. "
-            "Explore all four tabs using my official link in the description."
+            "Ever wondered why the Redeem to Bitcoin button inside FaucetPay stays locked even when you've got thousands of Reward Points sitting there? "
+            "Here's the exact rule most beginners miss. "
+            "Inside FaucetPay, ten Reward Points equal one Bitcoin satoshi at a fixed rate—but redeeming to BTC is a one-shot drain of your entire balance, and it requires a one million RP minimum. "
+            "Your daily login streak grows automatically by one point every consecutive day up to one hundred RP, with zero claiming needed. "
+            "And if you don't feel like waiting for one million points, you can use small balances right now on twenty-four-hour Paid-to-Click boosts starting at just one hundred twenty-eight RP. "
+            "Check your RP dashboard through my official link in the description."
         ),
         "headers": [
-            ("CHANNEL 1 OF 4 • 600+ FAUCETS", "DIRECT CREDITS + STREAK TRACKING"),
-            ("CHANNEL 2 & 3 • PTC & OFFERWALL", "25–45S ADS + 100 USDP = 1 USDT"),
-            ("CHANNEL 4 • CONTENT CREATOR", "SUBMIT REVIEWS & EARN DIRECTLY"),
+            ("RULE 1 OF 3 • 1,000,000 RP MIN", "ONE-SHOT BTC DRAIN AT 10 RP = 1 SAT"),
+            ("RULE 2 OF 3 • AUTO DAILY STREAK", "GROWS UP TO 100 RP ON SIGN-IN"),
+            ("RULE 3 OF 3 • SMALL BALANCE TIP", "PTC BOOSTS START AT JUST 128 RP"),
         ],
         "captions": [
-            ("ONE HUB FOR ALL MICRO-EARNING", "NO WITHDRAWAL NEEDED PER TASK"),
-            ("1. 600+ VERIFIED FAUCETS", "FAVORITE THE HIGHEST-PAYING SITES"),
-            ("2. PAID-TO-CLICK & 3. CREATOR", "25–45S ADS + CREATOR REWARDS"),
-            ("4. VETTED OFFERWALLS!", "CONVERT 100 USDP = 1 USDT EASILY"),
+            ("WHY REDEEM TO BTC STAYS LOCKED", "MINIMUM THRESHOLD IS 1,000,000 RP"),
+            ("FIXED MATH: 10 RP = 1 SATOSHI", "1M RP = 100,000 BTC SATOSHIS"),
+            ("DON'T WANT TO WAIT FOR 1M RP?", "PTC +10% STARTS AT ONLY 128 RP"),
+            ("OR SAVE FOR DAILY & REFERRAL!", "CHOOSE 1 ACTIVE BOOST AT A TIME"),
         ],
     },
     {
-        "id": 27,
-        "slug": "27_faucet_list_verified_spotlight_rules",
+        "id": 32,
+        "slug": "32_faucetpay_bounties_and_20_supported_coins",
+        "zoom": 1.05,
+        "segments": [
+            (0.00, 1.45, False),
+            (104.70, 105.50, False),
+            (105.50, 106.50, False),
+            (70.00, 71.00, False),
+        ],
+        "voice": MAIN_CREATOR_VOICE,
+        "broll": "fp-broll-ui-balance",
+        "theme": {"bg_top": (10, 26, 22), "bg_bot": (18, 50, 42), "glow": (14, 46, 38), "accent": (90, 245, 190), "gold": (255, 215, 80)},
+        "intro_l1": "FAUCETPAY MICRO-WALLET 101",
+        "intro_l2": "BOUNTIES, 20+ COINS & 300M+ REWARDS",
+        "outro_l1": "OPEN YOUR MICRO-WALLET HUB",
+        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
+        "script": (
+            "If you're collecting tiny crypto payouts, normal wallets usually wipe them out in network fees—and that's the exact problem FaucetPay was built to fix. "
+            "It's already paid out over three hundred million micro-rewards across more than twenty supported coins, with over six hundred verified faucets connected. "
+            "Whenever you claim from a faucet, finish a bounty, or earn as a creator, everything lands straight in one balance without withdrawing separately from each site. "
+            "Inside the Earn hub, you can also mix faucets and quick ads with staking up to twenty-four point four percent max APR. "
+            "Plus, there are dedicated free faucet lists for ten major coins from Bitcoin and Solana to USDT and Tron. "
+            "Take a look yourself using my official link in the description."
+        ),
+        "headers": [
+            ("OVERVIEW • 20+ COINS IN ONE", "300M+ REWARDS • 612 VERIFIED SITES"),
+            ("ZERO CLAIM FRICTION", "CREDITED STRAIGHT TO YOUR BALANCE"),
+            ("10 FREE FAUCET LISTS", "BTC, ETH, SOL, USDT, LTC & TRON"),
+        ],
+        "captions": [
+            ("BUILT FOR SMALL CRYPTO PAYOUTS", "20+ COINS & 612 VERIFIED FAUCETS"),
+            ("NO WITHDRAWAL NEEDED PER CLAIM", "BOUNTIES & CLAIMS SETTLE INSTANTLY"),
+            ("STAKE, CLICK OR CLAIM IN 1 HUB", "UP TO 24.4% MAX APR LIVE NOW"),
+            ("10 DEDICATED FREE FAUCET LISTS!", "BTC, SOL, DOGE, USDT, TRX & FEY"),
+        ],
+    },
+    {
+        "id": 33,
+        "slug": "33_faucetpay_paid_to_click_ads_guide",
         "zoom": 1.06,
         "segments": [
-            (0.10, 1.35, False),
-            (1.90, 2.95, False),
-            (2.95, 3.85, False),
-            (3.85, 4.45, False),
+            (105.45, 106.05, False),
+            (106.05, 106.65, False),
+            (91.80, 92.65, False),
+            (92.65, 93.35, False),
         ],
-        "voice": "en-GB-LibbyNeural",
-        "broll": "fp-broll-ui-balance",
-        "theme": {"bg_top": (12, 28, 16), "bg_bot": (22, 56, 30), "glow": (18, 50, 26), "accent": (110, 250, 130), "gold": (255, 220, 75)},
-        "intro_l1": "FAUCETPAY 600+ FAUCET LIST",
-        "intro_l2": "REAL 7-DAY DATA & UNPAID SPOTLIGHT",
-        "outro_l1": "BROWSE VERIFIED FAUCETS NOW",
+        "voice": MAIN_CREATOR_VOICE,
+        "broll": "fp-broll-ui-claim",
+        "theme": {"bg_top": (28, 10, 18), "bg_bot": (54, 18, 34), "glow": (50, 16, 30), "accent": (255, 115, 135), "gold": (255, 220, 75)},
+        "intro_l1": "FAUCETPAY PAID-TO-CLICK (PTC)",
+        "intro_l2": "25–45S ADS + LOW-COST RP BOOSTS",
+        "outro_l1": "TRY PAID-TO-CLICK ADS TODAY",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "Finding trustworthy crypto faucets on random websites is frustrating, which is why FaucetPay organizes over six hundred verified partners into one transparent directory. "
-            "With two-factor security on by default, instant zero-fee peer transfers, and over three hundred million rewards paid, the directory focuses on real proof. "
-            "First, every row shows real payout numbers—the exact amount paid over the last seven days and how many users were paid. "
-            "Second, live user ratings and health scores immediately warn you when a faucet runs dry. "
-            "Third, Spotlight picks are chosen by FaucetPay's team and never paid placements, and you can star your own favorites anytime. "
-            "Browse the list through my official link in the description."
+            "Getting screened out of long surveys gets old pretty fast, so FaucetPay's Paid-to-Click tab is a much cleaner way to pick up quick micro-rewards. "
+            "Open the Earn hub, tap Paid-to-Click, and you'll see dozens of fresh twenty-five to forty-five second ads ready to go—with featured campaigns pinned right at the top and no skipping required. "
+            "Every finished view drops straight into your main wallet balance automatically. "
+            "Now here's the smart trick before clearing a full batch: head over to the Power-up Shop first. "
+            "Twenty-four-hour Paid-to-Click boosts are surprisingly cheap—starting at just one hundred twenty-eight RP for plus ten percent, or one thousand two hundred forty RP to double your PTC payout for the whole day. "
+            "You can test it out via my official link in the description."
         ),
         "headers": [
-            ("SIGNAL 1 OF 3 • REAL 7-DAY DATA", "WEEKLY TOTALS & USERS PAID LIVE"),
-            ("SIGNAL 2 OF 3 • RATINGS & HEALTH", "SPOT DRY FAUCETS BEFORE CLICKING"),
-            ("SIGNAL 3 OF 3 • NEVER PAID PICKS", "CURATED SPOTLIGHT + STAR FAVORITES"),
+            ("OPEN PAID-TO-CLICK TAB", "25–45S ADS • NO SKIPPING NEEDED"),
+            ("DIRECT WALLET CREDITS", "61+ FRESH CAMPAIGNS READY DAILY"),
+            ("SMART RP BOOST TRICK", "+10% (128 RP) TO +100% (1,240 RP)"),
         ],
         "captions": [
-            ("2FA ON • 300M+ REWARDS PAID", "612 VERIFIED FAUCET PARTNERS"),
-            ("1. REAL 7-DAY PAYOUT NUMBERS", "EVERY ROW BACKED BY LIVE DATA"),
-            ("2. RATINGS & HEALTH SCORES", "SKIP BROKEN OR EMPTY FAUCETS"),
-            ("3. SPOTLIGHT IS NEVER PAID!", "FILTER BY BTC, LTC, DOGE, TRX & SOL"),
+            ("NO MORE SURVEY DISQUALIFICATIONS", "CREDITED STRAIGHT TO YOUR WALLET"),
+            ("WATCH 25–45 SECOND PTC ADS", "FEATURED CAMPAIGNS PINNED ON TOP"),
+            ("LOW-COST 24H PTC BOOSTS", "+10% FOR 128 RP • +50% FOR 628 RP"),
+            ("DOUBLE OR 10X YOUR PTC DAY!", "+100% (1,240 RP) • +1000% (11.4K)"),
         ],
     },
     {
-        "id": 28,
-        "slug": "28_multi_coin_affiliate_commissions_live",
+        "id": 34,
+        "slug": "34_faucetpay_custom_tracking_links_affiliate",
         "zoom": 1.05,
         "segments": [
-            (12.40, 14.40, False),
-            (19.80, 22.00, False),
-            (22.00, 25.20, False),
-            (30.00, 32.10, False),
+            (12.60, 14.20, False),
+            (15.90, 17.30, False),
+            (18.60, 19.65, False),
+            (19.75, 21.05, False),
         ],
-        "voice": "en-AU-WilliamNeural",
+        "voice": MAIN_CREATOR_VOICE,
         "broll": "fp-broll-ui-swap",
-        "theme": {"bg_top": (28, 16, 8), "bg_bot": (58, 34, 14), "glow": (52, 30, 12), "accent": (255, 175, 70), "gold": (100, 245, 220)},
-        "intro_l1": "MULTI-COIN AFFILIATE PAYOUTS",
-        "intro_l2": "LIVE USDT, PEPE & FEY COMMISSIONS",
-        "outro_l1": "START SHARING YOUR INVITE LINK",
+        "theme": {"bg_top": (10, 24, 34), "bg_bot": (18, 48, 66), "glow": (14, 44, 62), "accent": (85, 225, 255), "gold": (255, 165, 90)},
+        "intro_l1": "AFFILIATE TRACKING LINKS",
+        "intro_l2": "TRACK CHANNELS & 15-LANGUAGE ADS",
+        "outro_l1": "BUILD YOUR TRACKING LINKS NOW",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "Unlike referral programs that only reward a single signup bonus, FaucetPay's affiliate system pays a share across every faucet claim, PTC view, offerwall reward, and game your referrals play. "
-            "Every payout lands in a dedicated affiliate balance inside your micro-wallet that you can redeem anytime. "
-            "First, share your invite link directly to WhatsApp, Telegram, X, or Instagram using the one-tap copy-caption buttons. "
-            "Second, watch the live Recent Commissions drip—you can literally see real referral payouts settling across the network in real time. "
-            "Third, commissions settle natively across multiple coins including USDT, PEPE, and Feyorra straight to your balance. "
-            "Check out the dashboard via my official link in the description."
+            "If you paste the exact same referral link on YouTube, Telegram, and WhatsApp, you'll never know which channel is actually working. "
+            "FaucetPay's Affiliate Hub fixes that pretty cleanly. "
+            "Once someone joins through you, they stay tied to your account for life across faucets, PTC ads, offerwalls, and games. "
+            "Open the Marketing Kit and you've got ready-made HTML5 banners, animated GIFs, and motion videos in fifteen languages with your link already baked in. "
+            "Then switch over to the Tracking Links tab to create named links for each platform—each with its own URL and earnings counter—or use the one-tap share shortcuts including Instagram's copy-caption tool. "
+            "Check out the Affiliate Hub with my official link in the description."
         ),
         "headers": [
-            ("STEP 1 OF 3 • EARN ACROSS TABS", "FAUCETS, PTC, OFFERWALLS & GAMES"),
-            ("STEP 2 OF 3 • 1-TAP SOCIAL SHARE", "WHATSAPP, INSTAGRAM & TELEGRAM"),
-            ("STEP 3 OF 3 • MULTI-COIN DRIP", "LIVE USDT, PEPE & FEY COMMISSIONS"),
+            ("LIFETIME MULTI-TAB SHARE", "FAUCETS, PTC, OFFERWALLS & GAMES"),
+            ("15-LANGUAGE MARKETING KIT", "HTML5, GIFS, SOCIAL & VIDEO ADS"),
+            ("CUSTOM TRACKING & SHARE", "SEPARATE COUNTERS + 1-TAP SHARE"),
         ],
         "captions": [
-            ("DEDICATED AFFILIATE BALANCE", "REDEEM TO YOUR WALLET ANYTIME"),
-            ("1-TAP COPY CAPTION & SHARE", "WHATSAPP, TELEGRAM & INSTAGRAM"),
-            ("LIVE NETWORK COMMISSION DRIP", "TRANSPARENT REAL-TIME PAYOUTS"),
-            ("NATIVE MULTI-COIN PAYOUTS!", "SETTLES IN USDT, PEPE & FEY LIVE"),
+            ("STOP GUESSING WHICH POST WORKS", "LIFETIME MULTI-CHANNEL COMMISSIONS"),
+            ("15-LANGUAGE MARKETING KIT", "EMBED CODES CARRY YOUR LINK AUTO"),
+            ("NAMED CUSTOM TRACKING LINKS", "SEPARATE URL & EARNINGS COUNTER"),
+            ("1-TAP SOCIAL SHARE BUTTONS!", "WHATSAPP, TELEGRAM, X & INSTAGRAM"),
         ],
     },
     {
-        "id": 29,
-        "slug": "29_powerup_shop_ptc_vs_offerwall_math",
-        "zoom": 1.06,
-        "segments": [
-            (89.20, 90.40, False),
-            (90.65, 91.70, False),
-            (91.85, 93.20, False),
-            (93.40, 94.85, False),
-        ],
-        "voice": "en-IE-EmilyNeural",
-        "broll": "fp-broll-ui-claim",
-        "theme": {"bg_top": (30, 10, 26), "bg_bot": (60, 20, 52), "glow": (54, 18, 46), "accent": (255, 110, 205), "gold": (255, 220, 75)},
-        "intro_l1": "POWER-UP SHOP RP MATH",
-        "intro_l2": "WHY PTC COSTS 128 RP VS 60,250 RP",
-        "outro_l1": "SPEND YOUR RP SMARTER TODAY",
-        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
-        "script": (
-            "Before you spend your FaucetPay Reward Points in the Power-up Shop, compare the actual RP prices—because the difference between channels is huge. "
-            "Inside FaucetPay's micro-wallet, ten Reward Points equal one Bitcoin satoshi if you save and redeem directly to BTC. "
-            "First, Offerwall boosts start high at sixty thousand two hundred fifty RP for a twenty-four-hour plus ten percent bump, making sense only on heavy survey days. "
-            "Second, Paid-to-Click boosts are dramatically cheaper—just one hundred twenty-eight RP for plus ten percent, twelve hundred forty RP for plus one hundred percent, and eleven thousand four hundred twenty RP for plus one thousand percent. "
-            "Third, Daily RP starts at twenty-five thousand RP and Referral boosts start at twenty thousand RP—and only one boost runs at a time. "
-            "Explore your RP tab via my official link in the description."
-        ),
-        "headers": [
-            ("CHECK 1 OF 3 • BTC BASELINE", "10 RP = 1 SATOSHI FIXED REDEEM"),
-            ("CHECK 2 OF 3 • PTC VS OFFERWALL", "PTC 128 RP VS OFFERWALL 60,250 RP"),
-            ("CHECK 3 OF 3 • DAILY & REFERRAL", "20K–25K RP • 1 ACTIVE BOOST MAX"),
-        ],
-        "captions": [
-            ("BASELINE: 10 RP = 1 SATOSHI", "AUTO-CREDITED ON DAILY SIGN-IN"),
-            ("OFFERWALL +10% = 60,250 RP", "SAVE FOR HEAVY OFFERWALL DAYS"),
-            ("PTC BOOSTS START AT 128 RP!", "UP TO +1000% FOR 11,420 RP"),
-            ("DAILY RP (25K) & REFERRAL (20K)", "NO STACKING • PICK 1 CHANNEL"),
-        ],
-    },
-    {
-        "id": 30,
-        "slug": "30_faucetpay_telegram_app_and_free_faucets",
+        "id": 35,
+        "slug": "35_faucetpay_pooled_vs_500_fey_lp_staking",
         "zoom": 1.05,
         "segments": [
-            (38.00, 40.40, False),
-            (41.00, 43.20, False),
-            (55.50, 57.05, False),
-            (95.60, 96.75, False),
+            (37.80, 39.20, False),
+            (40.00, 41.10, False),
+            (41.20, 42.20, False),
+            (42.20, 43.10, False),
         ],
-        "voice": "en-NZ-MollyNeural",
-        "broll": "fp-broll-ui-balance",
-        "theme": {"bg_top": (12, 22, 34), "bg_bot": (24, 44, 68), "glow": (20, 42, 64), "accent": (115, 225, 255), "gold": (135, 250, 145)},
-        "intro_l1": "FAUCETPAY ECOSYSTEM TOUR",
-        "intro_l2": "STAKING, TELEGRAM APP & 10 FREE FAUCETS",
-        "outro_l1": "EXPLORE FAUCETPAY ECOSYSTEM",
+        "voice": MAIN_CREATOR_VOICE,
+        "broll": "fp-broll-ui-swap",
+        "theme": {"bg_top": (18, 16, 28), "bg_bot": (34, 30, 56), "glow": (30, 28, 52), "accent": (110, 250, 195), "gold": (255, 205, 85)},
+        "intro_l1": "1 FEY VS 500 FEY STAKING",
+        "intro_l2": "POOLED LOCKUP VS FLEXIBLE DEFI LP",
+        "outro_l1": "COMPARE LIVE STAKING POOLS",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "FaucetPay calls itself the micro-wallet built for small numbers—and when you scroll the full ecosystem, it connects way more than basic claims. "
-            "First, inside the Stake hub, you can review pooled rounds like Feyorra Pooled at twenty-four point three six percent APR alongside flexible BNB and TON liquidity pairs, all settling straight to your wallet. "
-            "Second, right from the Dashboard, quick Deposit and Withdraw tiles let you move funds in or off-platform alongside the Faucet Owner Dashboard. "
-            "Third, at the bottom of the platform you get one-tap access to the official Telegram app, public Fees, API Docs, and dedicated Free Crypto Faucet lists across ten major coins from Bitcoin and Solana to USDT and Tron. "
-            "Start exploring using my official link in the description."
+            "Before you stake Feyorra on FaucetPay, pay close attention to the minimum entry and lockup terms—because Pooled staking and Liquidity Pools are built for very different goals. "
+            "Every reward settles directly back into your micro-wallet, and My Holdings tracks your daily and thirty-day profit live in dollars. "
+            "If you're starting small, Feyorra Pooled only needs a one FEY minimum at twenty-four point three six percent APR, with a fifty-five-day fixed lockup and a live pool-fill bar. "
+            "On the flip side, if you want flexible access with no fixed lockup, BNB-FEY and TON-FEY Liquidity Pools are both flexible—but each requires a five hundred FEY minimum stake. "
+            "Use the Fixed and Flexible filters to pick what actually fits your plan, via my official link in the description."
         ),
         "headers": [
-            ("PART 1 OF 3 • BUILT-IN STAKING", "POOLED ROUNDS + FLEXIBLE DEFI LP"),
-            ("PART 2 OF 3 • WALLET & OWNER HUB", "QUICK DEPOSIT, WITHDRAW & FAAS"),
-            ("PART 3 OF 3 • TELEGRAM & 10 COINS", "OFFICIAL APP, FEES & FREE FAUCETS"),
+            ("MY HOLDINGS OVERVIEW", "LIVE USD VALUE, DAILY & 30D PROFIT"),
+            ("1 FEY POOLED STAKING", "24.36% APR • 55-DAY FIXED LOCKUP"),
+            ("500 FEY FLEXIBLE DEFI LP", "BNB/FEY & TON/FEY LIQUIDITY POOLS"),
         ],
         "captions": [
-            ("MADE FOR SMALL CRYPTO NUMBERS", "EARN, PLAY, SWAP & STAKE IN ONE"),
-            ("FLEXIBLE BNB/FEY & TON/FEY LP", "SETTLES STRAIGHT TO YOUR WALLET"),
-            ("FAST DEPOSIT & WITHDRAW TILES", "PLUS $5/MO FAUCET OWNER TOOLS"),
-            ("TELEGRAM APP + 10 FREE FAUCETS!", "BTC, ETH, SOL, USDT, TRX & MORE"),
+            ("ALL REWARDS SETTLE TO WALLET", "TRACK DAILY & 30-DAY PROFIT LIVE"),
+            ("SMALL START: FEYORRA POOLED", "ONLY 1 FEY MIN • 55-DAY LOCKUP"),
+            ("BNB/FEY LP: FLEXIBLE ACCESS", "REQUIRES 500 FEY MINIMUM STAKE"),
+            ("TON/FEY LP: FLEXIBLE + BASE APR!", "FILTER FIXED VS FLEXIBLE FIRST"),
         ],
     },
 ]
@@ -295,7 +298,7 @@ def build_studio_base_and_mask(theme):
     bg[:, :, 1] = t_g + (y_grid / H) * (b_g - t_g)
     bg[:, :, 2] = t_b + (y_grid / H) * (b_b - t_b)
 
-    dist_center = np.sqrt(((x_grid - W * 0.5) / 520.0) ** 2 + ((y_grid - H * 0.44) / 600.0) ** 2)
+    dist_center = np.sqrt(((x_grid - W * 0.5) / 540.0) ** 2 + ((y_grid - H * 0.46) / 620.0) ** 2)
     glow = np.exp(-dist_center ** 2)
     bg[:, :, 0] += glow * g_r
     bg[:, :, 1] += glow * g_g
@@ -306,7 +309,7 @@ def build_studio_base_and_mask(theme):
     draw = ImageDraw.Draw(bezel)
     draw.rounded_rectangle(
         [PHONE_X - 18, PHONE_Y - 16, PHONE_X + PHONE_W + 18, PHONE_Y + PHONE_H + 20],
-        radius=48, fill=(2, 10, 14, 218)
+        radius=48, fill=(2, 10, 14, 224)
     )
     draw.rounded_rectangle(
         [PHONE_X - 8, PHONE_Y - 8, PHONE_X + PHONE_W + 8, PHONE_Y + PHONE_H + 8],
@@ -335,7 +338,7 @@ def fit_font(draw, text, max_w, start_size):
 
 
 def generate_auto_voice(script_text, voice_name, work_dir):
-    """Generates natural sentence-by-sentence neural voice at 48 kHz with micro speed/pitch variation."""
+    """Generates smooth, consistent creator narration at 48 kHz with natural breathing pauses."""
     final_raw = os.path.join(work_dir, "tts_raw.wav")
     sentences = [s.strip() for s in re.split(r'(?<=[.!?])\s+', script_text.strip()) if s.strip()]
 
@@ -347,13 +350,13 @@ def generate_auto_voice(script_text, voice_name, work_dir):
             await comm.save(out_mp3)
 
         chunk_files = []
-        rng = random.Random(hash(voice_name) & 0xFFFFFFFF)
+        rng = random.Random(hash(voice_name + script_text[:40]) & 0xFFFFFFFF)
 
         for idx, sent in enumerate(sentences):
             c_mp3 = os.path.join(work_dir, f"chunk_{idx}.mp3")
             c_wav = os.path.join(work_dir, f"chunk_{idx}.wav")
-            rate_val = rng.choice(["-3%", "-1%", "+0%", "+2%", "+3%"])
-            pitch_val = rng.choice(["-2Hz", "-1Hz", "+0Hz", "+1Hz", "+2Hz"])
+            rate_val = rng.choice(["-1%", "+0%", "+1%", "+2%"])
+            pitch_val = rng.choice(["-1Hz", "+0Hz", "+1Hz"])
 
             for attempt in range(3):
                 try:
@@ -364,11 +367,15 @@ def generate_auto_voice(script_text, voice_name, work_dir):
                     print(f"⚠️ edge-tts chunk {idx} attempt {attempt + 1} failed: {exc}")
                     time.sleep(1.5)
 
-            pad_ms = rng.randint(150, 260)
+            if sent.endswith("?"):
+                pad_ms = rng.randint(250, 320)
+            else:
+                pad_ms = rng.randint(155, 225)
+
             subprocess.run([
                 "ffmpeg", "-y", "-loglevel", "error", "-i", c_mp3,
                 "-ac", "2", "-ar", "48000",
-                "-af", f"silenceremove=start_periods=1:start_silence=0.05:start_threshold=-45dB,apad=pad_dur={pad_ms / 1000.0:.3f}",
+                "-af", f"silenceremove=start_periods=1:start_silence=0.04:start_threshold=-45dB,apad=pad_dur={pad_ms / 1000.0:.3f}",
                 c_wav
             ], check=True)
             chunk_files.append(c_wav)
@@ -385,7 +392,7 @@ def generate_auto_voice(script_text, voice_name, work_dir):
         ], check=True)
 
         if os.path.exists(final_raw) and os.path.getsize(final_raw) > 10000:
-            print(f"🎙️ Generated Natural Home-Style Voice ({voice_name}, {len(sentences)} chunks)")
+            print(f"🎙️ Generated Natural Creator Voice ({voice_name}, {len(sentences)} chunks)")
             return final_raw
     except Exception as exc:
         print(f"⚠️ edge-tts chunked issue: {exc}")
@@ -398,7 +405,7 @@ def generate_auto_voice(script_text, voice_name, work_dir):
 
 
 def humanize_voice_for_review(voice_path, work_dir):
-    """Simulates a clean smartphone/lavalier mic recording at 48 kHz for YouTube specs."""
+    """Warm, clean USB/lavalier microphone EQ at 48 kHz without hollow artificial echo."""
     raw_wav = os.path.join(work_dir, "voice_clean.wav")
     human_wav = os.path.join(work_dir, "voice_human.wav")
 
@@ -406,12 +413,12 @@ def humanize_voice_for_review(voice_path, work_dir):
         "ffmpeg", "-y", "-loglevel", "error", "-i", voice_path,
         "-vn", "-ac", "2", "-ar", "48000",
         "-af", (
-            "highpass=f=85,lowpass=f=9600,"
-            "equalizer=f=180:t=q:w=1.2:g=2.4,"
-            "equalizer=f=650:t=q:w=1.5:g=-1.2,"
-            "equalizer=f=3100:t=q:w=1.3:g=1.4,"
-            "aecho=0.85:0.85:14|29:0.11|0.06,"
-            "acompressor=threshold=-22dB:ratio=1.7:attack=18:release=220,alimiter=limit=0.94"
+            "highpass=f=80,lowpass=f=11000,"
+            "equalizer=f=170:t=q:w=1.2:g=2.0,"
+            "equalizer=f=600:t=q:w=1.4:g=-1.0,"
+            "equalizer=f=3000:t=q:w=1.3:g=1.3,"
+            "aecho=0.88:0.88:11|22:0.06|0.03,"
+            "acompressor=threshold=-21dB:ratio=1.6:attack=16:release=200,alimiter=limit=0.95"
         ),
         raw_wav
     ], check=True)
@@ -422,11 +429,11 @@ def humanize_voice_for_review(voice_path, work_dir):
 
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error", "-i", raw_wav,
-        "-f", "lavfi", "-i", f"anoisesrc=color=brown:amplitude=0.0085:sample_rate=48000:duration={dur + 0.2}",
+        "-f", "lavfi", "-i", f"anoisesrc=color=brown:amplitude=0.0055:sample_rate=48000:duration={dur + 0.2}",
         "-filter_complex",
         f"[0:a]afade=t=out:st={max(0.5, dur - 0.25)}:d=0.25[v];"
-        f"[1:a]highpass=f=60,lowpass=f=900[room];"
-        f"[v][room]amix=inputs=2:duration=first:weights=1 0.30",
+        f"[1:a]highpass=f=60,lowpass=f=850[room];"
+        f"[v][room]amix=inputs=2:duration=first:weights=1 0.22",
         "-ar", "48000",
         human_wav
     ], check=True)
@@ -492,7 +499,7 @@ def prepare_broll_backdrop_reader(broll_path, total_dur, work_dir, to_close):
         "ffmpeg", "-y", "-loglevel", "error",
         "-stream_loop", "-1", "-i", broll_path,
         "-t", f"{total_dur:.2f}",
-        "-vf", f"fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=24:4,eq=brightness=-0.26:saturation=0.65",
+        "-vf", f"fps=30,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=24:4,eq=brightness=-0.26:saturation=0.68",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p", "-an",
         broll_bg_path
     ], check=True)
@@ -504,9 +511,9 @@ def prepare_broll_backdrop_reader(broll_path, total_dur, work_dir, to_close):
 def prepare_crystal_phone_clip(screen_path, vid_id, seg_idx, start_t, end_t, blur_deposit, zoom_factor, raw_dur, crop_box, target_dur, stage_offset_t, broll_clip, stage_pack, work_dir, to_close):
     base_rgb, bezel_rgb, bezel_alpha, screen_alpha = stage_pack
     safe_start = min(max(0.0, start_t), max(0.0, raw_dur - 0.8))
-    safe_end = min(max(safe_start + 0.55, end_t), raw_dur - 0.05)
-    src_dur = max(0.55, safe_end - safe_start)
-    pts_factor = min(22.0, max(0.65, target_dur / src_dur))
+    safe_end = min(max(safe_start + 0.6, end_t), raw_dur - 0.05)
+    src_dur = max(0.6, safe_end - safe_start)
+    pts_factor = min(20.0, max(0.65, target_dur / src_dur))
 
     x1, y1, x2, y2 = crop_box
     base_cw = max(2, (x2 - x1) // 2 * 2)
@@ -546,13 +553,15 @@ def prepare_crystal_phone_clip(screen_path, vid_id, seg_idx, start_t, end_t, blu
 
         progress = np.clip(t / max(0.1, target_dur), 0.0, 1.0)
         if (vid_id + seg_idx) % 2 == 0:
-            dyn_z = 1.0 + 0.032 * progress
+            dyn_z = 1.01 + 0.032 * progress
         else:
-            dyn_z = 1.032 - 0.032 * progress
+            dyn_z = 1.042 - 0.032 * progress
         nw = int(PHONE_W / dyn_z)
         nh = int(PHONE_H / dyn_z)
-        ox = (PHONE_W - nw) // 2
-        oy = (PHONE_H - nh) // 2
+        max_dx = max(0, PHONE_W - nw)
+        max_dy = max(0, PHONE_H - nh)
+        ox = int(max_dx * (0.5 + 0.25 * np.sin(progress * np.pi))) if max_dx > 0 else 0
+        oy = int(max_dy * progress) if (seg_idx % 2 == 1) else int(max_dy * (1.0 - progress))
         screen = cv2.resize(screen[oy:oy + nh, ox:ox + nw], (PHONE_W, PHONE_H), interpolation=cv2.INTER_LINEAR)
 
         canvas_f = base_rgb.astype(np.float32)
@@ -609,7 +618,7 @@ def make_step_header(step_tag, bot_text, start_t, duration, theme):
     b2 = draw.textbbox((0, 0), bot_text, font=f_bot)
     draw.text(((bw - (b1[2] - b1[0])) // 2, 17), step_tag, font=f_top, fill=(gd[0], gd[1], gd[2], 255))
     draw.text(((bw - (b2[2] - b2[0])) // 2, 55), bot_text, font=f_bot, fill=(255, 255, 255, 255))
-    return ImageClip(np.array(img)).set_start(start_t).set_duration(duration).set_position(((W - bw) // 2, 90))
+    return ImageClip(np.array(img)).set_start(start_t).set_duration(duration).set_position(((W - bw) // 2, 86))
 
 
 def make_punch_caption(line1, line2, start_t, duration, theme):
@@ -634,10 +643,10 @@ def make_punch_caption(line1, line2, start_t, duration, theme):
     x2, y2 = (canvas_w - w2) // 2, y1 + h1 + 12
     draw.text((x2 + 3, y2 + 3), line2, font=font2, fill=(0, 0, 0, 255))
     draw.text((x2, y2), line2, font=font2, fill=(ac[0], ac[1], ac[2], 255))
-    return ImageClip(np.array(img)).set_start(start_t).set_duration(duration).set_position(((W - canvas_w) // 2, 1490))
+    return ImageClip(np.array(img)).set_start(start_t).set_duration(duration).set_position(((W - canvas_w) // 2, 1495))
 
 
-def make_top_progress_bar(total_duration, theme):
+def make_bottom_progress_bar(total_duration, theme):
     bar_h = 12
     ac = theme["accent"]
     gd = theme["gold"]
@@ -647,36 +656,36 @@ def make_top_progress_bar(total_duration, theme):
         fill_w = int(np.clip(t / total_duration, 0.0, 1.0) * W)
         if fill_w > 0:
             x_grad = np.linspace(0, 1, fill_w)
-            frame[:, :fill_w, 0] = np.clip(gd[0] + x_grad * (ac[0] - gd[0]), 0, 255).astype(np.uint8)
-            frame[:, :fill_w, 1] = np.clip(gd[1] + x_grad * (ac[1] - gd[1]), 0, 255).astype(np.uint8)
-            frame[:, :fill_w, 2] = np.clip(gd[2] + x_grad * (ac[2] - gd[2]), 0, 255).astype(np.uint8)
+            frame[:, :fill_w, 0] = np.clip(ac[0] + x_grad * (gd[0] - ac[0]), 0, 255).astype(np.uint8)
+            frame[:, :fill_w, 1] = np.clip(ac[1] + x_grad * (gd[1] - ac[1]), 0, 255).astype(np.uint8)
+            frame[:, :fill_w, 2] = np.clip(ac[2] + x_grad * (gd[2] - ac[2]), 0, 255).astype(np.uint8)
         return frame
-    return VideoClip(make_frame, duration=total_duration).set_fps(30).set_position((0, 0))
+    return VideoClip(make_frame, duration=total_duration).set_fps(30).set_position((0, H - bar_h))
 
 
 def build_smooth_fintech_bed(duration, vid_idx, work_dir, to_close):
     bed_wav = os.path.join(work_dir, "bg_pulse.wav")
-    f1 = 108.0 + (vid_idx - 25) * 14.5
+    f1 = 104.0 + (vid_idx - 30) * 15.0
     f2 = f1 * 1.5
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error",
         "-f", "lavfi", "-i", f"sine=frequency={f1:.2f}:sample_rate=48000:duration={duration}",
         "-f", "lavfi", "-i", f"sine=frequency={f2:.2f}:sample_rate=48000:duration={duration}",
         "-filter_complex",
-        "[0:a]tremolo=f=1.6:d=0.35,lowpass=f=280,volume=0.07[a0];"
-        "[1:a]tremolo=f=3.2:d=0.40,lowpass=f=360,volume=0.04[a1];"
+        "[0:a]tremolo=f=1.5:d=0.35,lowpass=f=270,volume=0.065[a0];"
+        "[1:a]tremolo=f=3.0:d=0.38,lowpass=f=350,volume=0.035[a1];"
         f"[a0][a1]amix=inputs=2:duration=first,afade=t=in:st=0:d=0.8,afade=t=out:st={duration - 2.3}:d=2.3",
         "-ar", "48000",
         bed_wav
     ], check=True)
-    clip = AudioFileClip(bed_wav).volumex(0.14)
+    clip = AudioFileClip(bed_wav).volumex(0.13)
     to_close.append(clip)
     return clip
 
 
 def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
     vid = cfg["id"]
-    print(f"\n🚀 Rendering Batch-6 Video #{vid}: {cfg['slug']} (Voice: {cfg['voice']})")
+    print(f"\n🚀 Rendering Batch-7 Video #{vid}: {cfg['slug']} (Voice: {cfg['voice']})")
     work_dir = f"tmp_v{vid}"
     os.makedirs(work_dir, exist_ok=True)
     to_close = []
@@ -714,20 +723,20 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         layers = [base_timeline]
 
         if assets["logo"]:
-            layers.append(ImageClip(assets["logo"]).resize(width=210).set_start(intro_dur).set_duration(body_dur).set_position((W - 255, 24)))
+            layers.append(ImageClip(assets["logo"]).resize(width=205).set_start(intro_dur).set_duration(body_dur).set_position((42, 22)))
 
         t_s1 = intro_dur
         t_s2 = intro_dur + d1
         t_s3 = intro_dur + d1 + d2 + d3
 
-        spin_pos = (38, 240) if vid % 2 == 0 else (W - 166, 240)
-        claim_pos = (W - 238, 236) if vid % 2 == 0 else (30, 236)
+        spin_pos = (W - 160, 236) if vid % 2 == 1 else (34, 236)
+        claim_pos = (28, 236) if vid % 2 == 1 else (W - 234, 236)
 
-        spin_clip = make_greenscreen_sticker(assets["spin"], 126, t_s1 + 0.4, 2.4, spin_pos, to_close)
+        spin_clip = make_greenscreen_sticker(assets["spin"], 124, t_s1 + 0.4, 2.4, spin_pos, to_close)
         if spin_clip is not None:
             layers.append(spin_clip)
 
-        claim_clip = make_greenscreen_sticker(assets["claim"], 210, t_s3 + 0.15, min(2.4, d4), claim_pos, to_close)
+        claim_clip = make_greenscreen_sticker(assets["claim"], 206, t_s3 + 0.15, min(2.4, d4), claim_pos, to_close)
         if claim_clip is not None:
             layers.append(claim_clip)
 
@@ -744,23 +753,23 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         for (l1, l2), (st, dur) in zip(cfg["captions"], cap_times):
             layers.append(make_punch_caption(l1, l2, st, dur, theme))
 
-        layers.append(make_top_progress_bar(total_dur, theme))
+        layers.append(make_bottom_progress_bar(total_dur, theme))
         final_video = CompositeVideoClip(layers, size=(W, H)).set_duration(total_dur)
 
         bed = build_smooth_fintech_bed(total_dur, vid, work_dir, to_close)
-        audio_tracks = [voice.set_start(0.55).volumex(1.25), bed]
+        audio_tracks = [voice.set_start(0.55).volumex(1.26), bed]
 
         if assets["sonic"]:
-            a_in = AudioFileClip(assets["sonic"]).set_start(0.0).volumex(0.50)
-            a_out = AudioFileClip(assets["sonic"]).set_start(max(0.0, total_dur - outro_dur)).volumex(0.42)
+            a_in = AudioFileClip(assets["sonic"]).set_start(0.0).volumex(0.48)
+            a_out = AudioFileClip(assets["sonic"]).set_start(max(0.0, total_dur - outro_dur)).volumex(0.40)
             audio_tracks.extend([a_in, a_out])
             to_close.extend([a_in, a_out])
         if assets["drop"]:
-            a_drop = AudioFileClip(assets["drop"]).set_start(t_s2).volumex(0.45)
+            a_drop = AudioFileClip(assets["drop"]).set_start(t_s2).volumex(0.44)
             audio_tracks.append(a_drop)
             to_close.append(a_drop)
         if assets["cascade"]:
-            a_cas = AudioFileClip(assets["cascade"]).set_start(t_s3 + 0.15).volumex(0.62)
+            a_cas = AudioFileClip(assets["cascade"]).set_start(t_s3 + 0.15).volumex(0.60)
             audio_tracks.append(a_cas)
             to_close.append(a_cas)
 
@@ -794,10 +803,10 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         gc.collect()
 
 
-def build_batch_six():
+def build_batch_seven():
     screen_path = get_screen_recording()
     crop_box, raw_dur = get_video_info(screen_path)
-    print(f"📱 Loaded 110MB Video ({raw_dur:.1f}s) -> Rendering Batch 6 (Videos 26–30)...")
+    print(f"📱 Loaded 110MB Video ({raw_dur:.1f}s) -> Rendering Batch 7 (Videos 31–35)...")
 
     assets = {
         "intro": find_asset_file("fp-stream-intro-4s-alpha"),
@@ -813,8 +822,8 @@ def build_batch_six():
     for cfg in VIDEO_CONFIGS:
         render_single_video(cfg, screen_path, crop_box, raw_dur, assets)
         time.sleep(1.5)
-    print("\n🎉 Batch 6 (Videos 26–30) complete in outputs/")
+    print("\n🎉 Batch 7 (Videos 31–35) complete in outputs/")
 
 
 if __name__ == "__main__":
-    build_batch_six()
+    build_batch_seven()
