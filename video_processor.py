@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageFont
 # আপনার 110 MB (1 min 54 sec) ভিডিওটির Google Drive লিংক:
 GDRIVE_SCREEN_LINK = "https://drive.google.com/file/d/1wB0moDKxJ7_u1XS6AKQzSj945UEWUfi3/view?usp=sharing"
 
-# চ্যানেলের একটাই মেইন ন্যাচারাল ভয়েস (ফিমেল মেইন ভয়েস চাইলে শুধু "en-US-AvaNeural" করে দিন):
+# চ্যানেলের একটাই মেইন ন্যাচারাল ভয়েস:
 MAIN_CREATOR_VOICE = "en-US-AndrewNeural"
 
 # Pillow 10+ compatibility fix for MoviePy 1.0.3
@@ -32,190 +32,186 @@ PHONE_W, PHONE_H = 672, 1256
 PHONE_X = (W - PHONE_W) // 2
 PHONE_Y = 220
 
-# ব্যাচ ৭ (ভিডিও ৩১–৩৫): ডিপ-স্ক্যানড ক্লিন কাট (লোডিং বক্স, ব্রাউজার বার, জিমেইল পপ-আপ, ফুটার ও কল অডিও ১০০% বাদ)
+# ব্যাচ ৮ (ভিডিও ৩৬–৪০): ডিপ-স্ক্যান ভেরিফায়েড ক্লিন কাট (জিমেইল পপ-আপ, রেফারেল, উইথড্রয়াল, লোডিং ও কল অডিও ১০০% বাদ)
 VIDEO_CONFIGS = [
     {
-        "id": 31,
-        "slug": "31_faucetpay_1m_rp_btc_minimum_explained",
+        "id": 36,
+        "slug": "36_offerwall_usdp_100_to_1_usdt_guide",
         "zoom": 1.05,
         "segments": [
-            (89.45, 90.05, False),
-            (90.05, 90.65, False),
-            (91.85, 92.95, False),
-            (93.45, 94.65, False),
+            (104.70, 105.60, False),
+            (105.60, 106.50, False),
+            (107.00, 107.80, False),
+            (107.80, 108.60, False),
         ],
         "voice": MAIN_CREATOR_VOICE,
         "broll": "fp-broll-ui-claim",
-        "theme": {"bg_top": (12, 14, 34), "bg_bot": (22, 30, 68), "glow": (20, 34, 72), "accent": (90, 210, 255), "gold": (255, 210, 65)},
-        "intro_l1": "REWARD POINTS TO BITCOIN",
-        "intro_l2": "THE 1,000,000 RP MINIMUM EXPLAINED",
-        "outro_l1": "CHECK YOUR RP BALANCE NOW",
+        "theme": {"bg_top": (12, 22, 36), "bg_bot": (22, 46, 72), "glow": (18, 42, 66), "accent": (85, 220, 255), "gold": (255, 215, 70)},
+        "intro_l1": "FAUCETPAY OFFERWALLS & USDP",
+        "intro_l2": "HOW 100 USDP = 1 USDT WORKS",
+        "outro_l1": "TRY OFFERWALLS ON FAUCETPAY",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "Ever wondered why the Redeem to Bitcoin button inside FaucetPay stays locked even when you've got thousands of Reward Points sitting there? "
-            "Here's the exact rule most beginners miss. "
-            "Inside FaucetPay, ten Reward Points equal one Bitcoin satoshi at a fixed rate—but redeeming to BTC is a one-shot drain of your entire balance, and it requires a one million RP minimum. "
-            "Your daily login streak grows automatically by one point every consecutive day up to one hundred RP, with zero claiming needed. "
-            "And if you don't feel like waiting for one million points, you can use small balances right now on twenty-four-hour Paid-to-Click boosts starting at just one hundred twenty-eight RP. "
-            "Check your RP dashboard through my official link in the description."
+            "If you want tasks beyond basic faucet claims on FaucetPay, the Offerwall hub brings surveys, games, and partner walls into one place. "
+            "You get access to providers like TimeWall, Monlix, and CPX Research right inside your micro-wallet. "
+            "Rewards are tracked in USDP with a clear rate where one hundred USDP equals one USDT. "
+            "Once your USDP balance meets the minimum, you can convert it straight into your main wallet balance. "
+            "Check out the Offerwall tab using my official link in the description."
         ),
         "headers": [
-            ("RULE 1 OF 3 • 1,000,000 RP MIN", "ONE-SHOT BTC DRAIN AT 10 RP = 1 SAT"),
-            ("RULE 2 OF 3 • AUTO DAILY STREAK", "GROWS UP TO 100 RP ON SIGN-IN"),
-            ("RULE 3 OF 3 • SMALL BALANCE TIP", "PTC BOOSTS START AT JUST 128 RP"),
+            ("STEP 1 OF 3 • PARTNER OFFERWALLS", "TIMEWALL, MONLIX & CPX RESEARCH"),
+            ("STEP 2 OF 3 • USDP RATE MATH", "100 USDP = 1.00 USDT FIXED"),
+            ("STEP 3 OF 3 • DIRECT CONVERSION", "MOVE TO MAIN WALLET BALANCE"),
         ],
         "captions": [
-            ("WHY REDEEM TO BTC STAYS LOCKED", "MINIMUM THRESHOLD IS 1,000,000 RP"),
-            ("FIXED MATH: 10 RP = 1 SATOSHI", "1M RP = 100,000 BTC SATOSHIS"),
-            ("DON'T WANT TO WAIT FOR 1M RP?", "PTC +10% STARTS AT ONLY 128 RP"),
-            ("OR SAVE FOR DAILY & REFERRAL!", "CHOOSE 1 ACTIVE BOOST AT A TIME"),
+            ("SURVEYS, APPS & PARTNER WALLS", "ALL IN ONE FAUCETPAY HUB"),
+            ("VETTED OFFERWALL PROVIDERS", "TIMEWALL, MONLIX & CPX RESEARCH"),
+            ("SIMPLE USDP CONVERSION RATE", "100 USDP EQUALS 1 USDT"),
+            ("CONVERT STRAIGHT TO WALLET!", "NO EXTRA EXTERNAL WALLET NEEDED"),
         ],
     },
     {
-        "id": 32,
-        "slug": "32_faucetpay_bounties_and_20_supported_coins",
+        "id": 37,
+        "slug": "37_powerup_shop_daily_rp_and_referral_boosts",
         "zoom": 1.05,
         "segments": [
-            (0.00, 1.45, False),
-            (104.70, 105.50, False),
-            (105.50, 106.50, False),
-            (70.00, 71.00, False),
+            (89.50, 90.30, False),
+            (91.85, 92.70, False),
+            (93.00, 93.75, False),
+            (93.75, 94.50, False),
         ],
         "voice": MAIN_CREATOR_VOICE,
         "broll": "fp-broll-ui-balance",
-        "theme": {"bg_top": (10, 26, 22), "bg_bot": (18, 50, 42), "glow": (14, 46, 38), "accent": (90, 245, 190), "gold": (255, 215, 80)},
-        "intro_l1": "FAUCETPAY MICRO-WALLET 101",
-        "intro_l2": "BOUNTIES, 20+ COINS & 300M+ REWARDS",
-        "outro_l1": "OPEN YOUR MICRO-WALLET HUB",
+        "theme": {"bg_top": (26, 12, 32), "bg_bot": (52, 22, 62), "glow": (46, 20, 56), "accent": (210, 125, 255), "gold": (255, 220, 80)},
+        "intro_l1": "DAILY RP & REFERRAL BOOSTS",
+        "intro_l2": "PICK THE RIGHT 24H POWER-UP",
+        "outro_l1": "CHECK YOUR POWER-UP SHOP",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "If you're collecting tiny crypto payouts, normal wallets usually wipe them out in network fees—and that's the exact problem FaucetPay was built to fix. "
-            "It's already paid out over three hundred million micro-rewards across more than twenty supported coins, with over six hundred verified faucets connected. "
-            "Whenever you claim from a faucet, finish a bounty, or earn as a creator, everything lands straight in one balance without withdrawing separately from each site. "
-            "Inside the Earn hub, you can also mix faucets and quick ads with staking up to twenty-four point four percent max APR. "
-            "Plus, there are dedicated free faucet lists for ten major coins from Bitcoin and Solana to USDT and Tron. "
-            "Take a look yourself using my official link in the description."
+            "Before activating a twenty-four-hour Power-up in FaucetPay, it helps to compare how each boost category is priced. "
+            "Offerwall boosts start high at sixty thousand two hundred fifty RP for plus ten percent, while daily login streaks climb automatically up to one hundred RP per day. "
+            "Daily RP boosts start at twenty-five thousand RP and Referral boosts start at twenty thousand RP. "
+            "Keep in mind that only one Power-up can stay active at a time, so pick the one matching your activity that day. "
+            "Explore your RP options through my official link in the description."
         ),
         "headers": [
-            ("OVERVIEW • 20+ COINS IN ONE", "300M+ REWARDS • 612 VERIFIED SITES"),
-            ("ZERO CLAIM FRICTION", "CREDITED STRAIGHT TO YOUR BALANCE"),
-            ("10 FREE FAUCET LISTS", "BTC, ETH, SOL, USDT, LTC & TRON"),
+            ("COMPARE 1 OF 3 • DAILY RP", "STARTS AT 25,000 RP FOR 24H"),
+            ("COMPARE 2 OF 3 • REFERRALS", "STARTS AT 20,000 RP FOR 24H"),
+            ("COMPARE 3 OF 3 • SINGLE RULE", "ONLY 1 POWER-UP ACTIVE AT ONCE"),
         ],
         "captions": [
-            ("BUILT FOR SMALL CRYPTO PAYOUTS", "20+ COINS & 612 VERIFIED FAUCETS"),
-            ("NO WITHDRAWAL NEEDED PER CLAIM", "BOUNTIES & CLAIMS SETTLE INSTANTLY"),
-            ("STAKE, CLICK OR CLAIM IN 1 HUB", "UP TO 24.4% MAX APR LIVE NOW"),
-            ("10 DEDICATED FREE FAUCET LISTS!", "BTC, SOL, DOGE, USDT, TRX & FEY"),
+            ("COMPARE 24H POWER-UP TIERS", "MATCH BOOST TO DAILY ACTIVITY"),
+            ("DAILY RP BOOST FROM 25,000 RP", "BUILDS ON YOUR LOGIN STREAK"),
+            ("REFERRAL BOOST FROM 20,000 RP", "GREAT WHEN SHARING ACTIVE LINKS"),
+            ("ONLY 1 BOOST RUNS AT A TIME!", "PLAN BEFORE YOU ACTIVATE"),
         ],
     },
     {
-        "id": 33,
-        "slug": "33_faucetpay_paid_to_click_ads_guide",
+        "id": 38,
+        "slug": "38_feyorra_staking_apr_lockup_and_pool_fill",
         "zoom": 1.06,
         "segments": [
-            (105.45, 106.05, False),
-            (106.05, 106.65, False),
-            (91.80, 92.65, False),
-            (92.65, 93.35, False),
+            (37.80, 39.20, False),
+            (39.85, 40.80, False),
+            (41.00, 41.95, False),
+            (42.00, 43.00, False),
+        ],
+        "voice": MAIN_CREATOR_VOICE,
+        "broll": "fp-broll-ui-swap",
+        "theme": {"bg_top": (10, 26, 20), "bg_bot": (18, 52, 40), "glow": (14, 48, 36), "accent": (80, 245, 175), "gold": (255, 210, 75)},
+        "intro_l1": "FEYORRA STAKING CHECKLIST",
+        "intro_l2": "APR, LOCKUP DAYS & POOL FILL %",
+        "outro_l1": "VIEW STAKING POOLS LIVE",
+        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
+        "script": (
+            "When looking at Feyorra staking on FaucetPay, checking three numbers on the card saves you from surprises later. "
+            "Feyorra Pooled shows twenty-four point three six percent APR with a one FEY minimum and a fifty-five-day lockup period. "
+            "You can also check the live pool-fill progress right on the card and filter between Fixed and Flexible options. "
+            "Rewards settle back into your FaucetPay micro-wallet, so always check lockup terms before joining. "
+            "Check live pools via my official link in the description."
+        ),
+        "headers": [
+            ("CHECK 1 OF 3 • LIVE APR RATE", "FEYORRA POOLED AT 24.36% APR"),
+            ("CHECK 2 OF 3 • LOCKUP & MIN", "55-DAY LOCKUP • 1 FEY MINIMUM"),
+            ("CHECK 3 OF 3 • POOL PROGRESS", "CHECK FILL % & FILTER TABS"),
+        ],
+        "captions": [
+            ("READ EVERY STAKING CARD SPEC", "APR, LOCKUP & MINIMUM MATTER"),
+            ("FEYORRA POOLED: 24.36% APR", "55-DAY LOCKUP • 1 FEY MIN"),
+            ("WATCH POOL FILL PERCENTAGE", "FILTER FIXED VS FLEXIBLE POOLS"),
+            ("SETTLES TO YOUR MICRO-WALLET!", "REVIEW TERMS BEFORE LOCKING"),
+        ],
+    },
+    {
+        "id": 39,
+        "slug": "39_faucetpay_marketing_kit_banners_and_ads",
+        "zoom": 1.05,
+        "segments": [
+            (12.60, 14.30, False),
+            (15.90, 17.40, False),
+            (18.60, 19.70, False),
+            (19.70, 21.05, False),
+        ],
+        "voice": MAIN_CREATOR_VOICE,
+        "broll": "fp-broll-ui-balance",
+        "theme": {"bg_top": (28, 16, 10), "bg_bot": (56, 32, 18), "glow": (50, 28, 16), "accent": (255, 170, 75), "gold": (110, 240, 215)},
+        "intro_l1": "FAUCETPAY MARKETING KIT",
+        "intro_l2": "BANNERS, GIFS & ADS IN 15 LANGUAGES",
+        "outro_l1": "GRAB YOUR PROMO ASSETS NOW",
+        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
+        "script": (
+            "If you promote FaucetPay on social media or a site, the built-in Marketing Kit already prepares visuals with your referral tag included. "
+            "Inside the Affiliate section, you can browse banners, GIFs, HTML5 creatives, and short motion videos across fifteen languages. "
+            "There are also quick share buttons for social platforms along with custom tracking links to monitor results. "
+            "Any eligible referral activity credits your affiliate balance automatically. "
+            "Open the Affiliate hub using my official link in the description."
+        ),
+        "headers": [
+            ("ASSET TYPE 1 • BANNERS & GIFS", "READY WITH YOUR REFERRAL TAG"),
+            ("ASSET TYPE 2 • HTML5 & VIDEOS", "AVAILABLE IN 15 LANGUAGES"),
+            ("TRACKING • QUICK SHARE TOOLS", "MONITOR LINKS & COMMISSIONS"),
+        ],
+        "captions": [
+            ("READY-MADE PROMO CREATIVES", "DESIGNED FOR FAST SHARING"),
+            ("BANNERS, GIFS & MOTION ADS", "BUILT INTO THE AFFILIATE HUB"),
+            ("15 LANGUAGES SUPPORTED", "PAIR WITH CUSTOM TRACKING LINKS"),
+            ("EARN ON ELIGIBLE ACTIVITY!", "TRACKED IN AFFILIATE BALANCE"),
+        ],
+    },
+    {
+        "id": 40,
+        "slug": "40_faucetpay_600_faucets_and_micro_wallet_hub",
+        "zoom": 1.05,
+        "segments": [
+            (0.00, 1.45, False),
+            (1.90, 3.10, False),
+            (3.10, 4.10, False),
+            (3.85, 4.50, False),
         ],
         "voice": MAIN_CREATOR_VOICE,
         "broll": "fp-broll-ui-claim",
-        "theme": {"bg_top": (28, 10, 18), "bg_bot": (54, 18, 34), "glow": (50, 16, 30), "accent": (255, 115, 135), "gold": (255, 220, 75)},
-        "intro_l1": "FAUCETPAY PAID-TO-CLICK (PTC)",
-        "intro_l2": "25–45S ADS + LOW-COST RP BOOSTS",
-        "outro_l1": "TRY PAID-TO-CLICK ADS TODAY",
+        "theme": {"bg_top": (10, 24, 30), "bg_bot": (18, 48, 60), "glow": (14, 44, 56), "accent": (95, 235, 200), "gold": (255, 215, 75)},
+        "intro_l1": "600+ VERIFIED FAUCETS HUB",
+        "intro_l2": "FIND ACTIVE SITES WITH LIVE DATA",
+        "outro_l1": "BROWSE FAUCETS ON FAUCETPAY",
         "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
         "script": (
-            "Getting screened out of long surveys gets old pretty fast, so FaucetPay's Paid-to-Click tab is a much cleaner way to pick up quick micro-rewards. "
-            "Open the Earn hub, tap Paid-to-Click, and you'll see dozens of fresh twenty-five to forty-five second ads ready to go—with featured campaigns pinned right at the top and no skipping required. "
-            "Every finished view drops straight into your main wallet balance automatically. "
-            "Now here's the smart trick before clearing a full batch: head over to the Power-up Shop first. "
-            "Twenty-four-hour Paid-to-Click boosts are surprisingly cheap—starting at just one hundred twenty-eight RP for plus ten percent, or one thousand two hundred forty RP to double your PTC payout for the whole day. "
-            "You can test it out via my official link in the description."
+            "Sifting through dozens of random crypto sites wastes time, so FaucetPay puts over six hundred verified faucets in one searchable directory. "
+            "Every listing shows recent seven-day payout totals, user ratings, and health indicators so you can spot active sites quickly. "
+            "You can star your favorite faucets and jump straight into the Earn hub whenever you want to claim. "
+            "All micro-rewards go directly into your FaucetPay balance in one spot. "
+            "Explore the directory via my official link in the description."
         ),
         "headers": [
-            ("OPEN PAID-TO-CLICK TAB", "25–45S ADS • NO SKIPPING NEEDED"),
-            ("DIRECT WALLET CREDITS", "61+ FRESH CAMPAIGNS READY DAILY"),
-            ("SMART RP BOOST TRICK", "+10% (128 RP) TO +100% (1,240 RP)"),
+            ("DIRECTORY 1 • 600+ FAUCETS", "SEARCHABLE VERIFIED LIST"),
+            ("DIRECTORY 2 • 7-DAY & HEALTH", "CHECK PAYOUTS & RATINGS LIVE"),
+            ("DIRECTORY 3 • STAR FAVORITES", "QUICK ACCESS FROM EARN HUB"),
         ],
         "captions": [
-            ("NO MORE SURVEY DISQUALIFICATIONS", "CREDITED STRAIGHT TO YOUR WALLET"),
-            ("WATCH 25–45 SECOND PTC ADS", "FEATURED CAMPAIGNS PINNED ON TOP"),
-            ("LOW-COST 24H PTC BOOSTS", "+10% FOR 128 RP • +50% FOR 628 RP"),
-            ("DOUBLE OR 10X YOUR PTC DAY!", "+100% (1,240 RP) • +1000% (11.4K)"),
-        ],
-    },
-    {
-        "id": 34,
-        "slug": "34_faucetpay_custom_tracking_links_affiliate",
-        "zoom": 1.05,
-        "segments": [
-            (12.60, 14.20, False),
-            (15.90, 17.30, False),
-            (18.60, 19.65, False),
-            (19.75, 21.05, False),
-        ],
-        "voice": MAIN_CREATOR_VOICE,
-        "broll": "fp-broll-ui-swap",
-        "theme": {"bg_top": (10, 24, 34), "bg_bot": (18, 48, 66), "glow": (14, 44, 62), "accent": (85, 225, 255), "gold": (255, 165, 90)},
-        "intro_l1": "AFFILIATE TRACKING LINKS",
-        "intro_l2": "TRACK CHANNELS & 15-LANGUAGE ADS",
-        "outro_l1": "BUILD YOUR TRACKING LINKS NOW",
-        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
-        "script": (
-            "If you paste the exact same referral link on YouTube, Telegram, and WhatsApp, you'll never know which channel is actually working. "
-            "FaucetPay's Affiliate Hub fixes that pretty cleanly. "
-            "Once someone joins through you, they stay tied to your account for life across faucets, PTC ads, offerwalls, and games. "
-            "Open the Marketing Kit and you've got ready-made HTML5 banners, animated GIFs, and motion videos in fifteen languages with your link already baked in. "
-            "Then switch over to the Tracking Links tab to create named links for each platform—each with its own URL and earnings counter—or use the one-tap share shortcuts including Instagram's copy-caption tool. "
-            "Check out the Affiliate Hub with my official link in the description."
-        ),
-        "headers": [
-            ("LIFETIME MULTI-TAB SHARE", "FAUCETS, PTC, OFFERWALLS & GAMES"),
-            ("15-LANGUAGE MARKETING KIT", "HTML5, GIFS, SOCIAL & VIDEO ADS"),
-            ("CUSTOM TRACKING & SHARE", "SEPARATE COUNTERS + 1-TAP SHARE"),
-        ],
-        "captions": [
-            ("STOP GUESSING WHICH POST WORKS", "LIFETIME MULTI-CHANNEL COMMISSIONS"),
-            ("15-LANGUAGE MARKETING KIT", "EMBED CODES CARRY YOUR LINK AUTO"),
-            ("NAMED CUSTOM TRACKING LINKS", "SEPARATE URL & EARNINGS COUNTER"),
-            ("1-TAP SOCIAL SHARE BUTTONS!", "WHATSAPP, TELEGRAM, X & INSTAGRAM"),
-        ],
-    },
-    {
-        "id": 35,
-        "slug": "35_faucetpay_pooled_vs_500_fey_lp_staking",
-        "zoom": 1.05,
-        "segments": [
-            (37.80, 39.20, False),
-            (40.00, 41.10, False),
-            (41.20, 42.20, False),
-            (42.20, 43.10, False),
-        ],
-        "voice": MAIN_CREATOR_VOICE,
-        "broll": "fp-broll-ui-swap",
-        "theme": {"bg_top": (18, 16, 28), "bg_bot": (34, 30, 56), "glow": (30, 28, 52), "accent": (110, 250, 195), "gold": (255, 205, 85)},
-        "intro_l1": "1 FEY VS 500 FEY STAKING",
-        "intro_l2": "POOLED LOCKUP VS FLEXIBLE DEFI LP",
-        "outro_l1": "COMPARE LIVE STAKING POOLS",
-        "outro_l2": "OFFICIAL LINK IN DESCRIPTION ↓",
-        "script": (
-            "Before you stake Feyorra on FaucetPay, pay close attention to the minimum entry and lockup terms—because Pooled staking and Liquidity Pools are built for very different goals. "
-            "Every reward settles directly back into your micro-wallet, and My Holdings tracks your daily and thirty-day profit live in dollars. "
-            "If you're starting small, Feyorra Pooled only needs a one FEY minimum at twenty-four point three six percent APR, with a fifty-five-day fixed lockup and a live pool-fill bar. "
-            "On the flip side, if you want flexible access with no fixed lockup, BNB-FEY and TON-FEY Liquidity Pools are both flexible—but each requires a five hundred FEY minimum stake. "
-            "Use the Fixed and Flexible filters to pick what actually fits your plan, via my official link in the description."
-        ),
-        "headers": [
-            ("MY HOLDINGS OVERVIEW", "LIVE USD VALUE, DAILY & 30D PROFIT"),
-            ("1 FEY POOLED STAKING", "24.36% APR • 55-DAY FIXED LOCKUP"),
-            ("500 FEY FLEXIBLE DEFI LP", "BNB/FEY & TON/FEY LIQUIDITY POOLS"),
-        ],
-        "captions": [
-            ("ALL REWARDS SETTLE TO WALLET", "TRACK DAILY & 30-DAY PROFIT LIVE"),
-            ("SMALL START: FEYORRA POOLED", "ONLY 1 FEY MIN • 55-DAY LOCKUP"),
-            ("BNB/FEY LP: FLEXIBLE ACCESS", "REQUIRES 500 FEY MINIMUM STAKE"),
-            ("TON/FEY LP: FLEXIBLE + BASE APR!", "FILTER FIXED VS FLEXIBLE FIRST"),
+            ("600+ VERIFIED FAUCET SITES", "ORGANIZED IN ONE DIRECTORY"),
+            ("CHECK 7-DAY PAYOUTS & RATINGS", "SPOT RELIABLE SITES FASTER"),
+            ("STAR YOUR FAVORITE FAUCETS", "KEEP TOP PICKS EASY TO FIND"),
+            ("ALL CREDITS IN ONE WALLET!", "SIMPLE MICRO-EARNING WORKFLOW"),
         ],
     },
 ]
@@ -511,8 +507,8 @@ def prepare_broll_backdrop_reader(broll_path, total_dur, work_dir, to_close):
 def prepare_crystal_phone_clip(screen_path, vid_id, seg_idx, start_t, end_t, blur_deposit, zoom_factor, raw_dur, crop_box, target_dur, stage_offset_t, broll_clip, stage_pack, work_dir, to_close):
     base_rgb, bezel_rgb, bezel_alpha, screen_alpha = stage_pack
     safe_start = min(max(0.0, start_t), max(0.0, raw_dur - 0.8))
-    safe_end = min(max(safe_start + 0.6, end_t), raw_dur - 0.05)
-    src_dur = max(0.6, safe_end - safe_start)
+    safe_end = min(max(safe_start + 0.55, end_t), raw_dur - 0.05)
+    src_dur = max(0.55, safe_end - safe_start)
     pts_factor = min(20.0, max(0.65, target_dur / src_dur))
 
     x1, y1, x2, y2 = crop_box
@@ -665,7 +661,7 @@ def make_bottom_progress_bar(total_duration, theme):
 
 def build_smooth_fintech_bed(duration, vid_idx, work_dir, to_close):
     bed_wav = os.path.join(work_dir, "bg_pulse.wav")
-    f1 = 104.0 + (vid_idx - 30) * 15.0
+    f1 = 106.0 + (vid_idx - 35) * 14.0
     f2 = f1 * 1.5
     subprocess.run([
         "ffmpeg", "-y", "-loglevel", "error",
@@ -685,7 +681,7 @@ def build_smooth_fintech_bed(duration, vid_idx, work_dir, to_close):
 
 def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
     vid = cfg["id"]
-    print(f"\n🚀 Rendering Batch-7 Video #{vid}: {cfg['slug']} (Voice: {cfg['voice']})")
+    print(f"\n🚀 Rendering Batch-8 Video #{vid}: {cfg['slug']} (Voice: {cfg['voice']})")
     work_dir = f"tmp_v{vid}"
     os.makedirs(work_dir, exist_ok=True)
     to_close = []
@@ -694,7 +690,7 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         raw_voice = generate_auto_voice(cfg["script"], cfg["voice"], work_dir)
         voice = humanize_voice_for_review(raw_voice, work_dir)
         to_close.append(voice)
-        total_dur = max(44.0, round(voice.duration + 3.4, 2))
+        total_dur = max(36.0, round(voice.duration + 2.6, 2))
 
         theme = cfg["theme"]
         stage_pack = build_studio_base_and_mask(theme)
@@ -703,7 +699,7 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         broll_path = find_asset_file(cfg["broll"]) or find_asset_file("fp-broll-")
         broll_clip = prepare_broll_backdrop_reader(broll_path, total_dur, work_dir, to_close)
 
-        intro_dur, outro_dur = 2.0, 2.6
+        intro_dur, outro_dur = 1.8, 2.4
         body_dur = total_dur - intro_dur - outro_dur
         d1, d2, d3, d4 = body_dur * 0.25, body_dur * 0.26, body_dur * 0.25, body_dur * 0.24
         durs = [d1, d2, d3, d4]
@@ -803,10 +799,10 @@ def render_single_video(cfg, screen_path, crop_box, raw_dur, assets):
         gc.collect()
 
 
-def build_batch_seven():
+def build_batch_eight():
     screen_path = get_screen_recording()
     crop_box, raw_dur = get_video_info(screen_path)
-    print(f"📱 Loaded 110MB Video ({raw_dur:.1f}s) -> Rendering Batch 7 (Videos 31–35)...")
+    print(f"📱 Loaded 110MB Video ({raw_dur:.1f}s) -> Rendering Batch 8 (Videos 36–40)...")
 
     assets = {
         "intro": find_asset_file("fp-stream-intro-4s-alpha"),
@@ -822,8 +818,8 @@ def build_batch_seven():
     for cfg in VIDEO_CONFIGS:
         render_single_video(cfg, screen_path, crop_box, raw_dur, assets)
         time.sleep(1.5)
-    print("\n🎉 Batch 7 (Videos 31–35) complete in outputs/")
+    print("\n🎉 Batch 8 (Videos 36–40) complete in outputs/")
 
 
 if __name__ == "__main__":
-    build_batch_seven()
+    build_batch_eight()
